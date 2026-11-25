@@ -1,0 +1,5 @@
+BuildWise 后台首次登录
+用户名：admin
+密码：FmtSBR89jtBfLelg92OTc3HH
+
+登录后请修改密码。此文件及整个 data 文件夹不可公开上传。

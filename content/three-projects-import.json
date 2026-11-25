@@ -1,0 +1,338 @@
+{
+  "广州无限极广场": {
+    "zh-CN": [
+      {
+        "text": "广州无限极广场位于白云新城，是无限极全球总部，由扎哈・哈迪德建筑事务所主创，容柏生结构事务所、广东省建筑设计研究院配合深化，2016 年开工，2021 年建成投入使用。项目总建筑面积 18.5 万㎡，由 A、B 两座 8 层塔楼组成，整体形态提取无限符号 “∞”，以两道斜向空中连廊将两座塔楼串联，形成闭环流动的环形布局，彻底跳出传统规整办公楼的形态语言。建筑内部设置多处连续弧形中庭、多层挑空，搭配 ETFE 气枕采光顶，自然光能够逐层渗透至内部空间；外立面由层层扭转、连续变化的曲面构成，采用穿孔铝板作为外围护材料，兼具遮阳与通风性能，适配广州炎热多雨的岭南气候。项目同时按照绿色三星、LEED 铂金级标准打造，屋顶绿化、雨水回收系统与开放的公共空间相结合，将雕塑化的建筑造型、生态节能策略和总部办公功能融为一体。",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699105.jpg",
+        "caption": ""
+      },
+      {
+        "text": "建筑的空间组织与表皮设计是本项目的突出亮点。不同于常规办公楼内廊式布局，本项目采用环形流动的开放式动线，中庭作为核心公共枢纽，串联起办公、展示、休闲等功能，弱化封闭办公室的割裂感。曲面外立面没有重复的标准单元，建筑轮廓随高度持续扭转变化，穿孔铝板的孔洞排布经过专项优化，兼顾采光控制、遮阳降噪和视觉效果。多处悬挑、内凹、转角的复杂曲面，塑造出丰富的光影变化；ETFE 气枕采光顶轻盈通透，相比厚重玻璃屋面大幅降低自重，同时解决大跨度中庭的采光、防水与隔热难题，让内部空间拥有柔和均匀的自然光环境，实现建筑美学与室内使用体验的统一。",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699046.jpg",
+        "caption": ""
+      },
+      {
+        "text": "本工程核心结构体系为弱连接斜交连体钢结构，属于典型超限连体结构。两座塔楼主体采用钢筋混凝土框架 - 剪力墙结构，在 3 层、6 至 7 层设置两道大跨度斜交钢桁架连廊，最大净跨 86.4m。设计没有采用刚性连体方案，而是采用弱连接减震思路，连廊桁架底部设置弹簧支座搭配粘滞阻尼器，允许双塔在地震、温度作用下产生一定的相对变形，大幅消减连体带来的扭转耦联效应，规避刚性连体的抗震风险。大量斜向落地斜柱跟随建筑曲面走向布置，直接承接上部荷载，把流畅的曲线形态转化为受力体系，实现建筑造型与结构一体化。针对广州台风环境，开展刚性模型风洞试验，对曲面转角、悬挑区域的局部负压和风振效应进行专项验算，对钢桁架、支座以及幕墙支撑节点加强处理。",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699052.jpg",
+        "caption": ""
+      },
+      {
+        "text": "数字化建造与异形构件施工控制是本工程落地的关键难点。外立面一共约 2.8 万块穿孔铝板，每一块都是独有的双曲异形板材，不存在通用标准件，全程依靠 BIM 参数化模型完成曲面拆分、坐标提取、下料放样，完工后使用三维扫描进行偏差校核，保证曲面顺滑连续。中庭 ETFE 采光顶的空间网格、气枕找形、密封排水、防雷构造都需要专项设计。超长钢连廊采用工厂分段预制、现场高空拼装的施工方案，提前做施工全过程模拟，严格控制合拢温度、焊接顺序，卸载阶段实时监测桁架应力与位移，控制安装残余应力。该项目为异形曲面、弱连接超限连体建筑提供了成熟的设计与建造思路，证明数字化技术可以支撑高自由度曲线建筑落地，平衡造型表现力、结构安全和项目落地成本。",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699050.jpg",
+        "caption": ""
+      }
+    ],
+    "en": [
+      {
+        "text": "Guangzhou Infinitus Plaza in Baiyun New Town is the global headquarters of Infinitus. Designed by Zaha Hadid Architects, with design development by RBS Architectural Engineering Design Associates and the Architectural Design and Research Institute of Guangdong Province, it was built between 2016 and 2021. Its 185,000 m² comprises two eight-storey towers linked by two diagonal skybridges. Inspired by the infinity symbol, the flowing closed loop departs from conventional office forms. Continuous curved atriums and multi-storey voids beneath ETFE cushion skylights bring daylight into the interior. The twisting, continuously varying façade uses perforated aluminium panels for shading and ventilation suited to Guangzhou’s hot, rainy climate. Designed to China’s three-star green building and LEED Platinum standards, the scheme combines green roofs, rainwater recycling and open public spaces, integrating sculptural form, environmental strategies and headquarters functions.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699105.jpg",
+        "caption": ""
+      },
+      {
+        "text": "Spatial organization and façade design are defining features. An open circulating loop replaces conventional internal office corridors, linking workspaces, exhibition areas and leisure facilities through atriums that serve as shared hubs. The curved façade has no repeating standard unit and twists continuously with height. Its aluminium perforations were optimized for daylight control, shading, noise reduction and visual effect. Complex cantilevers, recesses and curved corners create varied light and shadow. Lightweight translucent ETFE cushion skylights substantially reduce self-weight compared with heavy glass roofs, while addressing daylighting, waterproofing and insulation over large atriums. Soft, even natural light reconciles architectural expression with interior comfort.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699046.jpg",
+        "caption": ""
+      },
+      {
+        "text": "The principal connecting structure uses diagonally crossing steel links with flexible connections, forming a connected-building system beyond conventional code limits. Both towers employ reinforced-concrete frame–shear-wall systems. Two large-span diagonal steel-truss bridges connect level 3 and levels 6–7, with a maximum clear span of 86.4 m. Instead of rigid links, spring bearings and viscous dampers beneath the bridge trusses permit relative movement under earthquakes and temperature changes, reducing torsional coupling and the seismic risks of rigid connections. Numerous inclined columns follow the architectural curves down to ground level and carry upper loads directly. Rigid-model wind tunnel tests addressed Guangzhou’s typhoons; local suction and wind-induced vibration at curved corners and cantilevers were checked, and steel trusses, bearings and curtain-wall support connections were strengthened.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699052.jpg",
+        "caption": ""
+      },
+      {
+        "text": "Digital construction and control of irregular components were key challenges. The façade contains about 28,000 perforated aluminium panels, each a unique doubly curved element without a standard interchangeable part. Parametric BIM models supported surface subdivision, coordinate extraction and fabrication setting-out; 3D scanning checked completed surfaces for smooth continuity. ETFE atrium roofs required specialist design of spatial grids, cushion form-finding, seals, drainage and lightning protection. The long steel bridges were factory-prefabricated in segments and assembled at height on site. Full construction simulations informed closure temperature and welding sequence. Real-time truss stress and displacement monitoring during support unloading controlled residual installation stress. The project provides developed approaches for irregular curved, flexibly linked buildings beyond conventional code limits, demonstrating how digital methods balance expressive forms, structural safety and implementation cost.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699050.jpg",
+        "caption": ""
+      }
+    ],
+    "fr": [
+      {
+        "text": "Situé dans la nouvelle ville de Baiyun, Guangzhou Infinitus Plaza accueille le siège mondial d’Infinitus. Conçu par Zaha Hadid Architects, avec le développement de RBS Architectural Engineering Design Associates et de l’Institut de conception et de recherche architecturales du Guangdong, il a été construit de 2016 à 2021. Ses 185 000 m² réunissent deux tours de huit étages reliées par deux passerelles diagonales. Inspirée du symbole de l’infini, cette boucle fluide s’écarte des bureaux conventionnels. Des atriums courbes et des vides sur plusieurs niveaux, coiffés de coussins ETFE, diffusent la lumière en profondeur. La façade torsadée et continuellement variable utilise des panneaux d’aluminium perforé pour l’ombrage et la ventilation adaptés au climat chaud et pluvieux. Conçu selon les standards chinois de bâtiment écologique trois étoiles et LEED Platine, le projet associe toitures végétalisées, récupération des eaux pluviales et espaces publics ouverts, réunissant architecture sculpturale, environnement et fonctions de siège.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699105.jpg",
+        "caption": ""
+      },
+      {
+        "text": "L’organisation spatiale et l’enveloppe sont les principaux atouts. Une circulation ouverte en boucle remplace les couloirs traditionnels ; les atriums relient bureaux, expositions et détente comme des pôles communs, limitant le morcellement des bureaux fermés. La façade courbe ne comporte aucun module répétitif et tourne progressivement avec la hauteur. Les perforations de l’aluminium ont été optimisées pour la lumière, l’ombrage, l’atténuation du bruit et l’effet visuel. Porte-à-faux, retraits et angles courbes complexes produisent des jeux d’ombre variés. Les coussins ETFE, légers et translucides, réduisent fortement le poids par rapport au verre tout en répondant aux besoins d’éclairage, d’étanchéité et d’isolation des grands atriums. Ils créent une lumière douce et homogène conciliant esthétique et qualité d’usage.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699046.jpg",
+        "caption": ""
+      },
+      {
+        "text": "Le système principal de liaison est constitué de structures métalliques diagonales à connexions souples, dépassant les limites réglementaires conventionnelles des bâtiments reliés. Les tours utilisent des portiques et voiles en béton armé. Deux passerelles à treillis diagonaux relient le niveau 3 et les niveaux 6–7, avec une portée libre maximale de 86,4 m. Des appuis à ressort et amortisseurs visqueux sous les treillis autorisent les mouvements relatifs sous séisme et température, réduisant le couplage en torsion et les risques des liaisons rigides. De nombreux poteaux inclinés suivent les courbes jusqu’au sol et reprennent directement les charges supérieures. Les essais en soufflerie sur maquette rigide ont étudié les typhons de Guangzhou ; suctions locales et vibrations des angles et porte-à-faux ont été vérifiées, avec renforcement des treillis, appuis et supports de murs-rideaux.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699052.jpg",
+        "caption": ""
+      },
+      {
+        "text": "La construction numérique et la maîtrise des éléments irréguliers ont été essentielles. La façade compte environ 28 000 panneaux d’aluminium perforé, chacun à double courbure unique, sans pièce standard interchangeable. Le BIM paramétrique a servi à subdiviser les surfaces, extraire les coordonnées et préparer la fabrication ; le scan 3D a contrôlé les écarts et la continuité après réalisation. Les toitures ETFE ont nécessité des études spécifiques du maillage, de la recherche de forme, des joints, du drainage et de la protection contre la foudre. Les passerelles ont été préfabricées par tronçons puis assemblées en hauteur. La simulation complète a guidé la température de fermeture et l’ordre des soudures ; le suivi des contraintes et déplacements au déchargement a maîtrisé les contraintes résiduelles. Le projet fournit des méthodes abouties pour les bâtiments courbes irréguliers à liaisons souples hors limites conventionnelles, conciliant expression, sécurité et coût grâce au numérique.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699050.jpg",
+        "caption": ""
+      }
+    ],
+    "es": [
+      {
+        "text": "Guangzhou Infinitus Plaza, en la nueva ciudad de Baiyun, es la sede mundial de Infinitus. Diseñado por Zaha Hadid Architects, con desarrollo de RBS Architectural Engineering Design Associates y del Instituto de Diseño e Investigación Arquitectónica de Guangdong, se construyó de 2016 a 2021. Sus 185.000 m² comprenden dos torres de ocho plantas conectadas por dos puentes diagonales. Inspirado en el símbolo del infinito, el circuito continuo se aparta de la oficina convencional. Atrios curvos y vacíos de varias plantas bajo cojines de ETFE permiten que la luz penetre en el interior. La fachada torsionada y cambiante utiliza aluminio perforado para sombra y ventilación adecuadas al clima cálido y lluvioso. Concebido según los estándares chinos de edificio ecológico de tres estrellas y LEED Platino, integra cubiertas verdes, recuperación de lluvia y espacios públicos abiertos, uniendo forma escultórica, estrategias ambientales y sede corporativa.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699105.jpg",
+        "caption": ""
+      },
+      {
+        "text": "La organización espacial y la envolvente son rasgos destacados. Un recorrido abierto y circular sustituye los pasillos tradicionales; los atrios conectan oficinas, exposiciones y ocio como núcleos compartidos, reduciendo la fragmentación. La fachada curva no repite módulos y gira continuamente con la altura. Las perforaciones se optimizaron para iluminación, sombra, reducción del ruido y efecto visual. Voladizos, retranqueos y esquinas curvas generan distintos juegos de luz. Los cojines de ETFE, ligeros y translúcidos, reducen considerablemente el peso frente al vidrio y resuelven iluminación, impermeabilización y aislamiento de los grandes atrios. La luz natural suave y uniforme une estética y experiencia interior.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699046.jpg",
+        "caption": ""
+      },
+      {
+        "text": "La conexión estructural principal utiliza enlaces diagonales de acero con uniones flexibles, configurando edificios conectados fuera de los límites normativos convencionales. Las torres emplean pórticos y muros de hormigón armado. Dos puentes de cerchas diagonales las unen en la planta 3 y las plantas 6–7, con una luz libre máxima de 86,4 m. Apoyos de resorte y amortiguadores viscosos bajo las cerchas permiten movimientos relativos por sismo y temperatura, reduciendo el acoplamiento torsional y los riesgos de uniones rígidas. Numerosos pilares inclinados siguen las curvas hasta el suelo y reciben directamente las cargas superiores. Ensayos de viento con modelo rígido estudiaron los tifones, las succiones y las vibraciones en esquinas y voladizos, reforzando cerchas, apoyos y conexiones del muro cortina.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699052.jpg",
+        "caption": ""
+      },
+      {
+        "text": "La construcción digital y el control de piezas irregulares fueron decisivos. La fachada reúne unos 28.000 paneles perforados, cada uno de doble curvatura única, sin piezas estándar intercambiables. El BIM paramétrico permitió dividir superficies, extraer coordenadas y preparar la fabricación; escaneos 3D verificaron desviaciones y continuidad. Las cubiertas ETFE exigieron diseño específico de malla, búsqueda de forma, sellado, drenaje y protección contra rayos. Los puentes se prefabricaron por tramos y se ensamblaron en altura. Las simulaciones completas guiaron la temperatura de cierre y la secuencia de soldadura; la monitorización de tensiones y desplazamientos durante la descarga controló las tensiones residuales. El proyecto ofrece métodos maduros para edificios curvos irregulares conectados flexiblemente fuera de límites convencionales, mostrando cómo lo digital equilibra forma, seguridad y coste.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699050.jpg",
+        "caption": ""
+      }
+    ],
+    "ar": [
+      {
+        "text": "تقع ساحة إنفينيتوس في مدينة باييون الجديدة بقوانغتشو وتضم المقر العالمي للشركة. قادت زها حديد للهندسة المعمارية التصميم، بمشاركة مكتب RBS ومعهد التصميم والبحوث المعمارية في قوانغدونغ في تطويره. بدأ البناء عام 2016 وافتتح عام 2021. تبلغ المساحة 185,000 متر مربع، وتتألف من برجين بثمانية طوابق يربطهما جسران قطريان. يستلهم الشكل رمز اللانهاية في حلقة متصلة تتجاوز نموذج المكاتب التقليدي. وتنقل الأفنية المنحنية والفراغات متعددة الطوابق تحت وسائد ETFE الضوء إلى الداخل. وتستخدم الواجهة الملتوية المتغيرة ألواح ألمنيوم مثقبة للتظليل والتهوية الملائمين للمناخ الحار الممطر. وصُمم المشروع وفق معيار المباني الخضراء الصيني ذي النجوم الثلاث وLEED البلاتيني، مع أسطح خضراء وإعادة استخدام الأمطار ومساحات عامة مفتوحة، جامعًا الشكل النحتي والاستدامة ووظائف المقر.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699105.jpg",
+        "caption": ""
+      },
+      {
+        "text": "يتميز المشروع بتنظيمه المكاني وغلافه. تحل حركة حلقية مفتوحة محل الممرات التقليدية، وتربط الأفنية المكاتب والعرض والاستراحة كمراكز مشتركة تقلل الانفصال. ولا تتكرر وحدات قياسية بالواجهة المنحنية، إذ تلتوي باستمرار مع الارتفاع. وحُسنت ثقوب الألمنيوم للتحكم بالضوء والتظليل والضوضاء والمظهر. وتولد البروزات والتراجعات والزوايا المنحنية ظلالًا متنوعة. وتقلل وسائد ETFE الخفيفة الشفافة الوزن مقارنة بالزجاج، مع توفير إضاءة الأفنية الكبيرة وعزلها المائي والحراري. ويجمع الضوء الطبيعي الناعم المتجانس بين الجمال وراحة الاستخدام.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699046.jpg",
+        "caption": ""
+      },
+      {
+        "text": "يعتمد الربط الرئيسي على وصلات فولاذية قطرية مرنة ضمن مبانٍ متصلة تتجاوز الحدود التنظيمية التقليدية. ويستخدم البرجان إطارات وجدران قص خرسانية مسلحة. ويربط جسران بجمالونات قطرية الطابق الثالث والطابقين السادس والسابع بأكبر بحر صافٍ 86.4 مترًا. وتسمح مساند نابضية ومخمدات لزجة تحت الجمالونات بحركة نسبية بفعل الزلازل والحرارة، فتقلل اقتران الالتواء ومخاطر الربط الصلب. وتتبع أعمدة مائلة المنحنيات إلى الأرض وتنقل الأحمال مباشرة. ودرست اختبارات نفق الرياح بنموذج صلب الأعاصير والشفط والاهتزاز عند الزوايا والبروزات، مع تعزيز الجمالونات والمساند ووصلات الجدران الستارية.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699052.jpg",
+        "caption": ""
+      },
+      {
+        "text": "كان البناء الرقمي وضبط القطع غير المنتظمة حاسمين. تضم الواجهة نحو 28,000 لوح مثقب، كل منها مزدوج الانحناء وفريد دون قطع قياسية مشتركة. واستُخدم BIM البارامتري لتقسيم السطوح واستخراج الإحداثيات وإعداد التصنيع، ثم المسح ثلاثي الأبعاد لفحص الانحرافات والاستمرارية. وتطلبت أسقف ETFE تصميم الشبكات وتحديد شكل الوسائد والإحكام والتصريف والحماية من الصواعق. وصُنعت الجسور مقطعيًا بالمصنع وجُمعت على ارتفاع. ووجهت المحاكاة الشاملة حرارة الإغلاق وتسلسل اللحام؛ وضبطت مراقبة الإجهادات والإزاحات أثناء تفريغ المساند الإجهادات المتبقية. ويقدم المشروع أساليب ناضجة للمباني المنحنية ذات الروابط المرنة خارج الحدود التقليدية، موازنًا التعبير والسلامة والتكلفة بالتقنيات الرقمية.",
+        "image": "https://cmsqn.infinitus.com.cn/122/upload/resources/image/16699050.jpg",
+        "caption": ""
+      }
+    ]
+  },
+  "广州亚运自行车馆": {
+    "zh-CN": [
+      {
+        "text": "广州亚运会自行车馆坐落于广州大学城中心湖畔，是 2010 年第十六届亚运会场地自行车赛事主场馆，由广东省建筑设计研究院主持设计，工程 2008 年底开工，2010 年竣工交付。场馆整体为椭圆形平面，建筑造型以自行车头盔为核心意象，融合亚运火炬的流动曲线，银色曲面壳体搭配飘逸的带状装饰铝板，和周边湖景、绿化形成统一的景观秩序。建筑设计充分适配岭南湿热气候，借鉴骑楼空间逻辑，东西侧设置连续遮阳外廊，南北组织对流通风，观众厅采用敞厅式布局，优先利用自然通风与中部天窗采光，在满足体育建筑大空间需求的同时，降低长期运营能耗。场馆总建筑面积约 11692㎡，地上三层，设计使用年限 100 年，赛时设置 4000 座席，是国内早期兼顾造型表现力、气候适应性与大跨度结构安全的代表性体育建筑。",
+        "image": "https://tyj.gz.gov.cn/img/1/1692/1692157/11013497.jpg",
+        "caption": ""
+      },
+      {
+        "text": "场馆内部空间围绕大跨度无遮挡观赛空间进行组织，完整的曲面屋盖覆盖整个比赛大厅，中部天窗将自然光均匀引入室内，避免局部强光直射影响赛事使用。建筑外立面壳体线条连续顺滑，没有多余分割构件，将围护、遮阳、造型功能整合在一起。外围遮阳廊道既是交通疏散空间，也起到缓冲隔热作用，减少太阳辐射直接进入大厅，配合自然通风策略，降低大空间场馆空调负荷，实现体育建筑功能、室内光环境与地域气候设计的融合。",
+        "image": "https://c2.biketo.com/d/file/picture/2010-11-02/c8be8a2de39b11bb2d6c6f8a1a20c481.jpg",
+        "caption": ""
+      },
+      {
+        "text": "本工程最核心的技术亮点为局部双层椭圆球面网壳钢屋盖，也是国内首例该形式的大跨度网壳结构，长轴跨度 147m、短轴跨度 123.6m，属于超限大跨度空间结构。区别于常规高矢跨比网壳，本项目为压缩室内无效容积、控制空调能耗，采用扁平壳体，长轴向矢跨比仅 1/10，显著提升了壳体稳定控制难度。结构采用 “中部单层网壳 + 周边局部双层环带” 的混合形式，兼顾单层网壳轻盈、用钢量省与双层网壳稳定性强的优势；壳体外侧设置封闭环形约束桁架，顺着建筑飘带造型布置加劲桁架，把建筑造型线条转化为结构受力构件，实现建筑形态与结构体系一体化。整个钢屋盖由 24 根钢筋混凝土圆柱支承，柱顶采用可径向滑动的铸钢球铰支座，搭配液体粘滞阻尼器形成减震体系，改善扁平网壳抗震性能。结合广州台风多发的特点，开展风洞试验，对曲面壳体风压、风振效应专项验算，对屋面围护、节点、支座限位加强处理。",
+        "image": "https://tyj.gz.gov.cn/img/1/1692/1692166/11013497.jpg",
+        "caption": ""
+      },
+      {
+        "text": "三维双曲网壳的加工、拼装与卸载是项目落地的主要难点。壳体杆件空间角度各不相同，大量异形构件依靠三维建模放样、工厂预制加工。现场采用地面分段拼装、分片吊装、空中合拢的施工方案，严格选定合拢温度，规划焊接顺序，减小焊接残余应力。支撑胎架分区布置，采用分级同步卸载方案，全过程布设应力、位移监测，实时掌握网壳变形状态，保障卸载过程平稳可控。该项目为扁平型混合网壳的设计、减震支座应用、风振控制积累了成熟工程经验，对国内同类大跨度体育建筑具备较高参考价值。",
+        "image": "",
+        "caption": ""
+      }
+    ],
+    "en": [
+      {
+        "text": "The Guangzhou Asian Games Velodrome beside Central Lake in Guangzhou Higher Education Mega Center hosted track cycling at the 16th Asian Games in 2010. Led by the Architectural Design and Research Institute of Guangdong Province, it was built from late 2008 to 2010. The elliptical plan and cycling-helmet form incorporate the flowing curves of the Games torch, with a silver curved shell and decorative aluminium ribbons complementing the lake and landscape. Adapted to Lingnan’s hot, humid climate and traditional arcaded spaces, shaded galleries line the east and west sides, with north–south cross-ventilation and an open auditorium. Natural ventilation and central skylights reduce operating energy while serving the large sports space. The three-storey building has about 11,692 m², 4,000 competition seats and a 100-year design working life, an early Chinese example combining expressive form, climate responsiveness and large-span safety.",
+        "image": "https://tyj.gz.gov.cn/img/1/1692/1692157/11013497.jpg",
+        "caption": ""
+      },
+      {
+        "text": "The interior is organized around a large unobstructed viewing space. A continuous curved roof covers the competition hall; central skylights distribute daylight evenly without localized direct glare affecting events. The external shell has smooth lines without unnecessary subdivisions, integrating enclosure, shading and form. Shaded perimeter galleries provide circulation and evacuation while acting as a thermal buffer against direct solar radiation. Together with natural ventilation, this reduces cooling loads and unifies sports functions, lighting quality and regional climate design.",
+        "image": "https://c2.biketo.com/d/file/picture/2010-11-02/c8be8a2de39b11bb2d6c6f8a1a20c481.jpg",
+        "caption": ""
+      },
+      {
+        "text": "The central technical feature is an elliptical spherical steel lattice-shell roof with locally double-layered areas, described in the source as China’s first large-span shell of this type. Major and minor spans are 147 m and 123.6 m, beyond conventional code limits. To reduce unused indoor volume and cooling energy, the shallow shell has a major-axis rise-to-span ratio of only 1:10, increasing stability challenges. A single-layer center and local double-layer peripheral ring combine lightness and steel efficiency with stability. A closed perimeter restraint truss and stiffening trusses following architectural ribbons turn formal lines into structural members. Twenty-four circular reinforced-concrete columns carry the roof through radially sliding cast-steel spherical hinged bearings and fluid viscous dampers to improve seismic performance. Wind tunnel tests and pressure and vibration checks addressed typhoons, with enhanced roof envelope, joints and bearing restraints.",
+        "image": "https://tyj.gz.gov.cn/img/1/1692/1692166/11013497.jpg",
+        "caption": ""
+      },
+      {
+        "text": "Fabrication, assembly and temporary-support unloading of the doubly curved three-dimensional shell were major challenges. Different member angles and many irregular components required 3D setting-out and factory fabrication. Ground assembly in segments, sectional lifting and closure at height were used. Closure temperature and welding sequence were planned to reduce residual stress. Temporary frames were zoned and unloaded progressively and synchronously, with continuous stress and displacement monitoring to track deformation and keep the process stable. The project developed practical experience in shallow hybrid lattice shells, damping bearings and wind-vibration control, offering a reference for comparable large-span sports buildings in China.",
+        "image": "",
+        "caption": ""
+      }
+    ],
+    "fr": [
+      {
+        "text": "Le vélodrome des Jeux asiatiques de Guangzhou, au bord du lac central de la cité universitaire, accueillait le cyclisme sur piste des XVIes Jeux de 2010. Conçu sous la direction de l’Institut de conception et de recherche architecturales du Guangdong, il a été construit de fin 2008 à 2010. Son plan elliptique et sa forme de casque intègrent les courbes de la torche des Jeux, avec une coque argentée et des rubans d’aluminium en harmonie avec le paysage. Adapté au climat chaud et humide du Lingnan et inspiré des arcades traditionnelles, il offre des galeries ombragées est et ouest, une ventilation traversante nord–sud et une salle ouverte. Ventilation naturelle et lanterneaux centraux réduisent l’énergie d’exploitation. Ses trois niveaux représentent environ 11 692 m², 4 000 places et une durée d’utilisation prévue de 100 ans : un exemple précoce en Chine associant forme expressive, climat et sécurité des grandes portées.",
+        "image": "https://tyj.gz.gov.cn/img/1/1692/1692157/11013497.jpg",
+        "caption": ""
+      },
+      {
+        "text": "L’intérieur s’organise autour d’un grand espace de spectacle sans obstacles. La toiture courbe continue couvre la salle ; les lanterneaux centraux diffusent la lumière sans éblouissement direct ponctuel gênant les épreuves. La coque extérieure lisse évite les divisions inutiles et réunit enveloppe, ombrage et forme. Les galeries périphériques assurent circulation et évacuation tout en constituant un tampon thermique contre le rayonnement direct. Avec la ventilation naturelle, elles réduisent les besoins de climatisation, reliant usage sportif, lumière et conception climatique régionale.",
+        "image": "https://c2.biketo.com/d/file/picture/2010-11-02/c8be8a2de39b11bb2d6c6f8a1a20c481.jpg",
+        "caption": ""
+      },
+      {
+        "text": "La principale innovation est une coque réticulée métallique sphérique elliptique, localement à double nappe, présentée dans le document comme la première chinoise de grande portée de ce type. Les axes de 147 m et 123,6 m dépassent les limites conventionnelles. La coque surbaissée limite le volume inutile et la climatisation, mais son rapport flèche/portée de seulement 1/10 sur le grand axe complique la stabilité. Une nappe centrale unique et une couronne périphérique localement double concilient légèreté, économie d’acier et stabilité. Un treillis fermé de ceinture et des raidisseurs suivant les rubans architecturaux deviennent éléments porteurs. Vingt-quatre poteaux circulaires en béton armé portent la toiture par des appuis sphériques articulés en acier moulé à glissement radial, associés à des amortisseurs visqueux fluides. Les essais en soufflerie et vérifications de pression et vibration liés aux typhons ont conduit à renforcer enveloppe, nœuds et dispositifs de retenue des appuis.",
+        "image": "https://tyj.gz.gov.cn/img/1/1692/1692166/11013497.jpg",
+        "caption": ""
+      },
+      {
+        "text": "Fabrication, assemblage et déchargement des supports provisoires de cette coque tridimensionnelle à double courbure ont été déterminants. Les angles variables des barres et nombreuses pièces spéciales ont nécessité modélisation 3D et préfabrication. Les tronçons ont été assemblés au sol, levés par panneaux et raccordés en hauteur. Température de fermeture et ordre des soudures ont limité les contraintes résiduelles. Les supports répartis par zones ont été déchargés progressivement et simultanément, sous surveillance continue des contraintes et déplacements. Le projet apporte une expérience des coques hybrides surbaissées, appuis dissipatifs et vibrations du vent, utile aux grands équipements sportifs similaires en Chine.",
+        "image": "",
+        "caption": ""
+      }
+    ],
+    "es": [
+      {
+        "text": "El Velódromo de los Juegos Asiáticos de Guangzhou, junto al lago central de la Ciudad Universitaria, acogió el ciclismo en pista de los XVI Juegos de 2010. Dirigido por el Instituto de Diseño e Investigación Arquitectónica de Guangdong, se construyó desde finales de 2008 hasta 2010. Su planta elíptica y forma de casco incorporan las curvas de la antorcha, con envolvente plateada y cintas de aluminio integradas en el paisaje. Adaptado al clima cálido y húmedo de Lingnan e inspirado en los soportales tradicionales, dispone de galerías sombreadas este y oeste, ventilación cruzada norte–sur y sala abierta. Ventilación natural y lucernarios centrales reducen el consumo operativo. Sus tres plantas reúnen unos 11.692 m², 4.000 localidades y una vida útil de diseño de 100 años, como ejemplo temprano en China de expresión formal, adaptación climática y seguridad de grandes luces.",
+        "image": "https://tyj.gz.gov.cn/img/1/1692/1692157/11013497.jpg",
+        "caption": ""
+      },
+      {
+        "text": "El interior se organiza en torno a un gran espacio de visión sin obstáculos. Una cubierta curva continua cubre la competición; los lucernarios centrales distribuyen luz uniforme sin deslumbramientos directos localizados. La envolvente lisa evita divisiones innecesarias e integra cerramiento, sombra y forma. Las galerías perimetrales sirven para circulación y evacuación y crean un colchón térmico contra la radiación directa. Con la ventilación natural reducen la refrigeración, vinculando función deportiva, iluminación y respuesta climática regional.",
+        "image": "https://c2.biketo.com/d/file/picture/2010-11-02/c8be8a2de39b11bb2d6c6f8a1a20c481.jpg",
+        "caption": ""
+      },
+      {
+        "text": "La principal innovación es una cáscara reticulada de acero esférica elíptica con zonas de doble capa, descrita como la primera china de gran luz de este tipo. Sus luces de 147 m y 123,6 m superan los límites normativos convencionales. Para reducir volumen inútil y climatización, se adoptó una forma rebajada con relación flecha/luz de solo 1/10 en el eje mayor, aumentando la dificultad de estabilidad. Una capa central y un anillo periférico parcialmente doble combinan ligereza, ahorro de acero y estabilidad. Una cercha perimetral cerrada y rigidizadores siguiendo las cintas arquitectónicas convierten la forma en resistencia. Veinticuatro pilares circulares de hormigón armado sostienen la cubierta mediante apoyos esféricos articulados de acero fundido con deslizamiento radial y amortiguadores viscosos de fluido. Ensayos de viento y verificaciones de presión y vibración ante tifones llevaron a reforzar envolvente, nudos y topes de apoyos.",
+        "image": "https://tyj.gz.gov.cn/img/1/1692/1692166/11013497.jpg",
+        "caption": ""
+      },
+      {
+        "text": "La fabricación, montaje y descarga de apoyos provisionales de la cáscara tridimensional de doble curvatura fueron retos principales. Los ángulos espaciales distintos y numerosas piezas especiales exigieron modelado 3D y fabricación en taller. Se ensamblaron segmentos en el suelo, se izaron por paños y se cerraron en altura. Temperatura de cierre y secuencia de soldadura redujeron tensiones residuales. Las cimbras distribuidas por zonas se descargaron gradual y simultáneamente bajo monitorización continua de tensiones y desplazamientos. El proyecto aporta experiencia en cáscaras híbridas rebajadas, apoyos amortiguados y vibraciones del viento, útil para instalaciones deportivas de grandes luces similares en China.",
+        "image": "",
+        "caption": ""
+      }
+    ],
+    "ar": [
+      {
+        "text": "يقع مضمار قوانغتشو لألعاب آسيا بجانب البحيرة المركزية في المدينة الجامعية، واستضاف سباقات الدراجات على المضمار في الدورة السادسة عشرة عام 2010. قاد معهد التصميم والبحوث المعمارية في قوانغدونغ تصميمه، وبُني من أواخر 2008 حتى 2010. مخططه بيضاوي وشكله مستوحى من الخوذة ومنحنيات الشعلة، مع غلاف فضي وأشرطة ألمنيوم متناغمة مع المشهد. ويراعي مناخ لينغنان الحار الرطب والأروقة التقليدية عبر ممرات مظللة شرقًا وغربًا وتهوية متقاطعة شمالًا وجنوبًا وصالة مفتوحة. وتقلل التهوية الطبيعية والإضاءة المركزية طاقة التشغيل. تبلغ مساحته نحو 11,692 مترًا مربعًا على ثلاثة طوابق، مع 4,000 مقعد وعمر تصميمي 100 سنة، مثالًا صينيًا مبكرًا يجمع الشكل والمناخ وسلامة البحور الكبيرة.",
+        "image": "https://tyj.gz.gov.cn/img/1/1692/1692157/11013497.jpg",
+        "caption": ""
+      },
+      {
+        "text": "ينظم الداخل حول فضاء مشاهدة واسع بلا عوائق. ويغطي سقف منحني متصل صالة المنافسة وتوزع فتحاته المركزية الضوء بالتساوي دون وهج مباشر موضعي. ويتكامل الغلاف الأملس دون تقسيمات زائدة مع الإحاطة والتظليل والشكل. وتوفر الأروقة المحيطة الحركة والإخلاء وتعمل حاجزًا حراريًا ضد الإشعاع المباشر. وبالتعاون مع التهوية الطبيعية تقل أحمال التكييف، وتتحد الوظيفة الرياضية والبيئة الضوئية والاستجابة المناخية.",
+        "image": "https://c2.biketo.com/d/file/picture/2010-11-02/c8be8a2de39b11bb2d6c6f8a1a20c481.jpg",
+        "caption": ""
+      },
+      {
+        "text": "أبرز الابتكارات قشرة شبكية فولاذية كروية بيضاوية بمناطق مزدوجة الطبقة، يصفها المستند بأنها الأولى صينيًا بهذا الشكل والبحر. يبلغ البحـران 147 و123.6 مترًا، خارج الحدود التقليدية. ولتقليل الحجم غير المستخدم والتكييف، اعتُمدت قشرة مفلطحة بنسبة ارتفاع إلى بحر 1/10 فقط على المحور الطويل، مما يصعب الاستقرار. وتجمع شبكة مركزية أحادية وحزام محيطي مزدوج جزئيًا الخفة وتوفير الفولاذ والاستقرار. وتحول جمالونات تقييد محيطية مغلقة وتقويات تتبع الأشرطة المعمارية الشكل إلى عناصر حاملة. ويحمل السقف 24 عمودًا خرسانيًا دائريًا عبر مساند مفصلية كروية من الفولاذ المصبوب بانزلاق شعاعي ومخمدات لزجة سائلة. وأدت اختبارات الرياح وفحوص الضغط والاهتزاز لمواجهة الأعاصير إلى تعزيز الغلاف والعقد ومحددات المساند.",
+        "image": "https://tyj.gz.gov.cn/img/1/1692/1692166/11013497.jpg",
+        "caption": ""
+      },
+      {
+        "text": "كان تصنيع القشرة ثلاثية الأبعاد مزدوجة الانحناء وتجميعها وتفريغ دعاماتها أبرز التحديات. وتطلب اختلاف الزوايا وكثرة الأجزاء الخاصة نمذجة ثلاثية الأبعاد وتصنيعًا بالمصنع. وجُمعت الأجزاء أرضيًا ورُفعت كقطاعات وأُغلقت وصلاتها على ارتفاع. وضُبطت حرارة الإغلاق وتسلسل اللحام لتقليل الإجهادات المتبقية. ووُزعت الدعامات حسب المناطق وفُرغت تدريجيًا وبالتزامن تحت مراقبة الإجهادات والإزاحات. وراكم المشروع خبرة في القشريات الهجينة المفلطحة والمساند المخمدة والتحكم في اهتزاز الرياح، مرجعًا للمباني الرياضية الصينية الكبيرة المشابهة.",
+        "image": "",
+        "caption": ""
+      }
+    ]
+  },
+  "昆明南站": {
+    "zh-CN": [
+      {
+        "text": "昆明南站坐落于昆明呈贡新区，是辐射南亚东南亚的大型综合高铁枢纽，由铁四院主持设计，2011 年开工，2016 年建成投运。项目总建筑面积 33.47 万㎡，设 16 站台 30 条到发线，建筑以 “雀舞春城、美丽绽放” 为设计主题，立面提取孔雀开屏的意象，八组扇形舒展的屋面单元依次排布，将云南地域文化与现代交通建筑融为一体。站房采用上进下出的立体流线布局，地上三层、地下一层，高架候车层横跨整个站场，与地铁、公交、出租无缝换乘。昆明气候温和，设计充分利用自然采光通风，屋面中部设置通长采光天窗，减少白天人工照明能耗，整体兼顾大型枢纽的门户形象、旅客通行效率与地域生态特点。",
+        "image": "https://photo.tuchong.com/5090341/f/423416398.jpg",
+        "caption": ""
+      },
+      {
+        "text": "候车大厅内部空间开阔连续，无过多竖向构件遮挡视线，通长天窗将自然光均匀洒入候车区域，弱化大体量建筑带来的压抑感。立面的孔雀羽毛造型单元由渐变的金属幕墙板块组成，线条舒展流畅，兼顾遮阳、防雨与造型表达。无站台柱雨篷延续主站房的屋面语言，保持整体视觉统一，站台区域通透开阔，便于旅客快速识别检票、出站通道。建筑空间优先保障客流疏导，大尺度通廊、清晰的竖向交通布局，能够适应节假日大客流集中集散，把文化表达、采光节能、枢纽功能三者结合在一起。",
+        "image": "https://www.nra.gov.cn/tlfc/tpsy/202204/W020220405845670011564.jpg",
+        "caption": ""
+      },
+      {
+        "text": "本工程屋盖采用倒梯形空间主桁架 + 网架组合体系，横向主桁架最大跨度 66m，两侧附带悬挑段，形成连续五跨受力形式，是站房核心受力结构。主桁架由钢管混凝土柱直接支承，桁架之间设置横向联系桁架与水平交叉支撑，提升整体刚度与稳定性。项目地处高烈度地震区域，按 9 度抗震设防开展专项设计，设置抗震缝将站房划分为多个独立结构单元，分缝位置采用可滑动铰支座，释放地震作用下的相对变形。屋盖桁架、斜向钢柱节点均做抗震性能化验算，同时开展风洞试验，复核大尺度屋面的风压分布，对悬挑端部、曲面转角等风振敏感区域加强构造，实现造型曲面与结构受力体系一体化。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/contentimg/2016/01/01/2016010111435156105.jpg",
+        "caption": ""
+      },
+      {
+        "text": "大跨度钢结构的分区拼装、同步提升是本项目施工控制重点。屋面钢结构总用钢量约 1 万吨，整体划分为多个拼装分区，采用地面预拼装、分块整体提升的方案，单块提升单元重量大，提升过程同步控制位移与高差。施工前依托 BIM 模型完成杆件编号、节点复核与全过程模拟，严格锁定合拢温度，控制焊接顺序，减少温度应力与焊接残余变形。提升就位后分级卸载，全程布设应力、位移监测系统，实时跟踪桁架受力变化。该项目为高设防烈度地区大型高铁站房的大跨度屋面、抗震分缝体系提供了成熟工程范例，证明大型交通枢纽可以在严格抗震要求下，兼顾文化造型、通行功能与结构安全。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/contentimg/2016/01/01/2016010111225927369.jpg",
+        "caption": ""
+      }
+    ],
+    "en": [
+      {
+        "text": "Kunming South Railway Station in Chenggong New District is a major integrated high-speed rail hub serving connections towards South and Southeast Asia. Led by China Railway Siyuan Survey and Design Group, it was built from 2011 to 2016. The project has 334,700 m², 16 platforms and 30 arrival/departure tracks. Its theme of a peacock dancing in the Spring City appears in eight fan-shaped roof units recalling a spreading tail, uniting Yunnan culture and modern transport architecture. Departures are above and arrivals below, across three above-ground levels and one basement. An elevated waiting hall spans the rail yard with seamless metro, bus and taxi connections. Kunming’s mild climate supports natural light and ventilation, with a continuous central skylight reducing daytime lighting demand. The design balances gateway identity, efficient circulation and regional environmental characteristics.",
+        "image": "https://photo.tuchong.com/5090341/f/423416398.jpg",
+        "caption": ""
+      },
+      {
+        "text": "The waiting hall is open and continuous with few vertical obstructions. A longitudinal skylight distributes daylight evenly, reducing the imposing feel of the large building. Graduated metal curtain-wall panels form flowing peacock-feather motifs combining shading, rain protection and visual expression. Canopies without platform columns continue the main roof language and leave open platform spaces where passengers readily identify boarding and exit routes. Wide concourses and clear vertical circulation support passenger distribution and concentrated holiday peaks, combining culture, daylight-based energy savings and hub functions.",
+        "image": "https://www.nra.gov.cn/tlfc/tpsy/202204/W020220405845670011564.jpg",
+        "caption": ""
+      },
+      {
+        "text": "The roof combines inverted-trapezoidal spatial primary trusses with a space frame. Transverse main trusses span up to 66 m, with cantilevers on both sides forming a continuous five-span system. Concrete-filled steel-tube columns directly support them; connecting trusses and horizontal cross-bracing improve stiffness and stability. In a high-seismic-intensity region, specialist design follows Chinese seismic fortification intensity 9. Seismic joints separate independent structural units, with sliding hinged bearings accommodating relative earthquake movement. Roof trusses and inclined steel-column connections underwent performance-based seismic checks. Wind tunnel testing checked pressure distributions, leading to strengthened details at wind-sensitive cantilever tips and curved corners, integrating form and load-bearing structure.",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/contentimg/2016/01/01/2016010111435156105.jpg",
+        "caption": ""
+      },
+      {
+        "text": "Zoned assembly and synchronous lifting of the large-span steelwork were key controls. About 10,000 tonnes of roof steel were divided into zones, preassembled on the ground and lifted as large units, requiring synchronized displacement and elevation control. BIM supported member identification, connection checks and full-process simulation. Closure temperature and welding sequence were controlled to reduce thermal stress and residual distortion. Following placement, temporary supports were unloaded in stages under continuous stress and displacement monitoring. The project provides a developed example for large-span roofs and seismic separation in high-speed railway stations in high-intensity seismic areas, balancing cultural form, circulation and safety under demanding seismic requirements.",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/contentimg/2016/01/01/2016010111225927369.jpg",
+        "caption": ""
+      }
+    ],
+    "fr": [
+      {
+        "text": "La gare de Kunming-Sud, dans le nouveau quartier de Chenggong, est un grand pôle intégré de trains à grande vitesse tourné vers l’Asie du Sud et du Sud-Est. Conçue sous la direction de China Railway Siyuan Survey and Design Group, elle a été construite de 2011 à 2016. Elle représente 334 700 m², 16 quais et 30 voies d’arrivée et de départ. Le thème du paon dansant dans la Ville du printemps se traduit par huit toitures en éventail rappelant sa queue déployée, associant culture du Yunnan et transport moderne. Les départs sont en haut et les arrivées en bas, sur trois niveaux hors sol et un sous-sol. La salle d’attente surélevée franchit les voies avec correspondances directes métro, bus et taxis. Le climat doux favorise lumière et ventilation naturelles ; un lanterneau central continu réduit l’éclairage diurne. Le projet concilie porte d’entrée, efficacité des parcours et écologie régionale.",
+        "image": "https://photo.tuchong.com/5090341/f/423416398.jpg",
+        "caption": ""
+      },
+      {
+        "text": "La salle d’attente est vaste et continue, avec peu d’obstacles verticaux. Le lanterneau longitudinal répartit la lumière uniformément et atténue l’impression de masse. Les panneaux métalliques gradués des murs-rideaux composent des plumes de paon, combinant ombrage, protection contre la pluie et expression. Les auvents sans poteaux sur les quais prolongent la toiture principale et dégagent les vues pour reconnaître accès et sorties. De larges passages et des circulations verticales lisibles facilitent les flux et pointes des congés, réunissant culture, économie d’éclairage et fonctionnement du pôle.",
+        "image": "https://www.nra.gov.cn/tlfc/tpsy/202204/W020220405845670011564.jpg",
+        "caption": ""
+      },
+      {
+        "text": "La toiture combine des treillis spatiaux principaux trapézoïdaux inversés et une structure réticulée. Les treillis transversaux atteignent 66 m, avec porte-à-faux latéraux formant un système continu à cinq travées. Des poteaux tubulaires en acier remplis de béton les portent directement ; treillis de liaison et contreventements horizontaux croisés assurent rigidité et stabilité. La conception suit l’intensité de protection sismique chinoise 9. Des joints divisent la gare en unités indépendantes ; des appuis articulés glissants permettent les déplacements relatifs. Les treillis et assemblages des poteaux inclinés ont été vérifiés selon une approche sismique fondée sur les performances. Les essais en soufflerie ont contrôlé les pressions et conduit à renforcer porte-à-faux et angles courbes sensibles au vent, intégrant forme et système porteur.",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/contentimg/2016/01/01/2016010111435156105.jpg",
+        "caption": ""
+      },
+      {
+        "text": "L’assemblage par zones et le levage synchronisé ont été essentiels. Les quelque 10 000 tonnes d’acier de toiture ont été préassemblées au sol et levées par grands ensembles avec contrôle synchronisé des déplacements et niveaux. Le BIM a servi au repérage, à la vérification des nœuds et à la simulation globale. Température de fermeture et ordre des soudures ont limité contraintes thermiques et déformations résiduelles. Les appuis provisoires ont ensuite été déchargés par étapes sous surveillance continue des contraintes et déplacements. Le projet constitue une référence pour les grandes toitures et la séparation sismique des gares à grande vitesse en zones de forte intensité, conciliant expression culturelle, circulation et sécurité sous exigences strictes.",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/contentimg/2016/01/01/2016010111225927369.jpg",
+        "caption": ""
+      }
+    ],
+    "es": [
+      {
+        "text": "La estación de Kunming Sur, en Chenggong, es un gran nodo integrado de alta velocidad orientado al sur y sudeste de Asia. Dirigida por China Railway Siyuan Survey and Design Group, se construyó de 2011 a 2016. Cuenta con 334.700 m², 16 andenes y 30 vías de llegada y salida. El tema del pavo real danzando en la Ciudad de la Primavera se expresa mediante ocho cubiertas en abanico que recuerdan una cola desplegada, uniendo Yunnan y transporte moderno. Organiza salidas arriba y llegadas abajo, con tres plantas sobre rasante y un sótano. La espera elevada cruza las vías y conecta directamente con metro, autobuses y taxis. El clima templado facilita luz y ventilación naturales; un lucernario central continuo reduce iluminación artificial diurna. Equilibra imagen de acceso, eficiencia y entorno regional.",
+        "image": "https://photo.tuchong.com/5090341/f/423416398.jpg",
+        "caption": ""
+      },
+      {
+        "text": "La espera ofrece un espacio amplio continuo con pocos obstáculos verticales. El lucernario longitudinal distribuye luz uniforme y reduce la sensación de masividad. Paneles metálicos graduados forman plumas de pavo real que aportan sombra, protección de lluvia y expresión. Las marquesinas sin pilares sobre andenes prolongan la cubierta principal y permiten identificar claramente embarques y salidas. Pasillos amplios y circulación vertical legible distribuyen viajeros y absorben las puntas festivas, combinando cultura, ahorro por luz natural y función de intercambio.",
+        "image": "https://www.nra.gov.cn/tlfc/tpsy/202204/W020220405845670011564.jpg",
+        "caption": ""
+      },
+      {
+        "text": "La cubierta combina cerchas espaciales principales trapezoidales invertidas y estructura espacial reticulada. Las transversales alcanzan 66 m, con voladizos laterales formando cinco vanos continuos. Pilares tubulares de acero rellenos de hormigón las sostienen directamente; cerchas de conexión y cruces horizontales mejoran rigidez y estabilidad. Se diseñó para intensidad de protección sísmica china 9. Juntas separan unidades independientes, con apoyos articulados deslizantes que permiten movimiento relativo. Cerchas y uniones de pilares inclinados se verificaron mediante diseño sísmico basado en prestaciones. Ensayos de viento comprobaron presiones y motivaron refuerzos de voladizos y esquinas curvas sensibles a vibraciones, uniendo geometría y resistencia.",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/contentimg/2016/01/01/2016010111435156105.jpg",
+        "caption": ""
+      },
+      {
+        "text": "El montaje por zonas y el izado sincronizado fueron esenciales. Unas 10.000 toneladas de acero se premontaron en el suelo y elevaron en grandes unidades con control sincronizado de desplazamientos y desniveles. BIM permitió identificar barras, revisar nudos y simular el proceso. Temperatura de cierre y secuencia de soldadura redujeron tensiones térmicas y deformaciones residuales. Los apoyos provisionales se descargaron después por etapas con monitorización continua de tensiones y desplazamientos. El proyecto ofrece un ejemplo consolidado de grandes cubiertas y separación sísmica para estaciones de alta velocidad en zonas de elevada intensidad, conciliando cultura, circulación y seguridad bajo exigencias estrictas.",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/contentimg/2016/01/01/2016010111225927369.jpg",
+        "caption": ""
+      }
+    ],
+    "ar": [
+      {
+        "text": "تقع محطة كونمينغ الجنوبية في تشنغقونغ، وهي مركز متكامل كبير للقطارات عالية السرعة باتجاه جنوب آسيا وجنوب شرقها. قادت مجموعة تشاينا ريلواي سيوان تصميمها، وبُنيت من 2011 إلى 2016. تبلغ المساحة 334,700 متر مربع، مع 16 رصيفًا و30 مسارًا للوصول والمغادرة. ويظهر موضوع الطاووس الراقص في مدينة الربيع عبر ثماني وحدات سقفية مروحية كذيله المبسوط، تجمع ثقافة يونّان والنقل الحديث. المغادرة بالأعلى والوصول بالأسفل على ثلاثة طوابق فوق الأرض وطابق سفلي. وتعبر قاعة الانتظار المرتفعة السكك وتتصل مباشرة بالمترو والحافلات وسيارات الأجرة. ويساعد المناخ المعتدل على الضوء والتهوية الطبيعيين، مع فتحة سقفية مركزية مستمرة تقلل الإضاءة نهارًا. ويوازن المشروع هوية البوابة وكفاءة الحركة والبيئة المحلية.",
+        "image": "https://photo.tuchong.com/5090341/f/423416398.jpg",
+        "caption": ""
+      },
+      {
+        "text": "قاعة الانتظار واسعة متصلة وقليلة العوائق الرأسية. وتوزع الفتحة الطويلة الضوء بالتساوي لتخفف الضخامة. وتكوّن الألواح المعدنية المتدرجة ريش الطاووس بالواجهة مع التظليل والحماية من المطر والتعبير البصري. وتواصل مظلات الأرصفة بلا أعمدة فوقها لغة السقف الرئيسي وتوضح مسارات الصعود والخروج. وتستوعب الممرات الواسعة والحركة الرأسية الواضحة توزيع المسافرين وذروة العطلات، جامعة الثقافة وتوفير الإضاءة ووظائف المركز.",
+        "image": "https://www.nra.gov.cn/tlfc/tpsy/202204/W020220405845670011564.jpg",
+        "caption": ""
+      },
+      {
+        "text": "يجمع السقف جمالونات فراغية رئيسية شبه منحرفة مقلوبة وشبكة فراغية. يبلغ البحر العرضي الأقصى 66 مترًا، مع بروزات جانبية ضمن خمسة بحور متصلة. وتحملها أعمدة فولاذية أنبوبية مملوءة بالخرسانة، مع جمالونات ربط وتدعيم أفقي متقاطع للصلابة والاستقرار. ويتبع التصميم شدة التحصين الزلزالي الصينية 9. وتقسم الفواصل وحدات مستقلة بمساند مفصلية منزلقة للحركة النسبية. وخضعت الجمالونات ووصلات الأعمدة المائلة لتحقق زلزالي قائم على الأداء. وفحصت اختبارات الرياح ضغوط السقف، مع تقوية أطراف البروزات والزوايا المنحنية الحساسة للاهتزاز لتكامل الشكل والمقاومة.",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/contentimg/2016/01/01/2016010111435156105.jpg",
+        "caption": ""
+      },
+      {
+        "text": "كان التجميع حسب المناطق والرفع المتزامن أساسيين. جُمّع نحو 10,000 طن من فولاذ السقف أرضيًا ورُفع بوحدات كبيرة مع مزامنة الإزاحات وفروق الارتفاع. واستُخدم BIM لترقيم القضبان ومراجعة العقد ومحاكاة المراحل. وضُبطت حرارة الإغلاق وتسلسل اللحام لتقليل الإجهادات الحرارية والتشوهات المتبقية. ثم فُرغت المساند تدريجيًا تحت مراقبة مستمرة للإجهادات والإزاحات. ويقدم المشروع نموذجًا ناضجًا للأسقف الكبيرة والفصل الزلزالي لمحطات السرعة العالية بمناطق الشدة المرتفعة، موازنًا الثقافة والحركة والسلامة ضمن متطلبات صارمة.",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/contentimg/2016/01/01/2016010111225927369.jpg",
+        "caption": ""
+      }
+    ]
+  }
+}

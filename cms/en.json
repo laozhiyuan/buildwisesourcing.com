@@ -1,0 +1,1260 @@
+{
+  "locale": "en",
+  "fields": [
+    {
+      "id": "0",
+      "type": "text",
+      "group": "页面标题与搜索摘要",
+      "label": "BuildWise — Engineering Advisory & Materials Sourcing"
+    },
+    {
+      "id": "1",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "BW"
+    },
+    {
+      "id": "2",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "BuildWise"
+    },
+    {
+      "id": "3",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "Engineering Advisory & Materials Sourcing"
+    },
+    {
+      "id": "4",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "🌐 English"
+    },
+    {
+      "id": "5",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "English"
+    },
+    {
+      "id": "6",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "中文"
+    },
+    {
+      "id": "7",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "العربية"
+    },
+    {
+      "id": "8",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "Français"
+    },
+    {
+      "id": "9",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "Español"
+    },
+    {
+      "id": "10",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "Menu"
+    },
+    {
+      "id": "11",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "FAQ"
+    },
+    {
+      "id": "12",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "Services"
+    },
+    {
+      "id": "13",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "Design example"
+    },
+    {
+      "id": "14",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "Experience"
+    },
+    {
+      "id": "15",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "How we work"
+    },
+    {
+      "id": "16",
+      "type": "text",
+      "group": "品牌与导航",
+      "label": "Discuss your project ↗"
+    },
+    {
+      "id": "18",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "Design insight."
+    },
+    {
+      "id": "19",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "Smarter sourcing."
+    },
+    {
+      "id": "20",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "Better project decisions."
+    },
+    {
+      "id": "24",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "Discuss your project"
+    },
+    {
+      "id": "25",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "↗"
+    },
+    {
+      "id": "26",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "See a sourcing example"
+    },
+    {
+      "id": "28",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "FROM PROJECT REQUIREMENTS TO PROCUREMENT"
+    },
+    {
+      "id": "29",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "01 / REQUIREMENTS"
+    },
+    {
+      "id": "30",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "02 / MATERIALS"
+    },
+    {
+      "id": "31",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "03 / COORDINATION"
+    },
+    {
+      "id": "32",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "ENGINEERING-INFORMED SOURCING"
+    },
+    {
+      "id": "33",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "Built on understanding."
+    },
+    {
+      "id": "34",
+      "type": "text",
+      "group": "首页首屏",
+      "label": "CHINA → YOUR PROJECT"
+    },
+    {
+      "id": "110",
+      "type": "text",
+      "group": "案例",
+      "label": "ILLUSTRATIVE PROJECT SCENARIO"
+    },
+    {
+      "id": "111",
+      "type": "text",
+      "group": "案例",
+      "label": "Steel building design review / Illustrative estimate"
+    },
+    {
+      "id": "112",
+      "type": "text",
+      "group": "案例",
+      "label": "Optimize the structural design."
+    },
+    {
+      "id": "113",
+      "type": "text",
+      "group": "案例",
+      "label": "Explore construction cost savings."
+    },
+    {
+      "id": "114",
+      "type": "text",
+      "group": "案例",
+      "label": "A hypothetical 20,000 m² single-storey warehouse in an overseas logistics park. An illustration"
+    },
+    {
+      "id": "115",
+      "type": "text",
+      "group": "案例",
+      "label": "The brief and initial scheme"
+    },
+    {
+      "id": "116",
+      "type": "text",
+      "group": "案例",
+      "label": "The owner needs a warehouse that accommodates storage operations and equipment, meets local req"
+    },
+    {
+      "id": "117",
+      "type": "text",
+      "group": "案例",
+      "label": "Our proposed review"
+    },
+    {
+      "id": "118",
+      "type": "text",
+      "group": "案例",
+      "label": "① Compare grids and spans."
+    },
+    {
+      "id": "119",
+      "type": "text",
+      "group": "案例",
+      "label": "Explore arrangements that preserve confirmed circulation, storage and equipment clearances. Eva"
+    },
+    {
+      "id": "120",
+      "type": "text",
+      "group": "案例",
+      "label": "② Refine member configurations."
+    },
+    {
+      "id": "121",
+      "type": "text",
+      "group": "案例",
+      "label": "Consider beams, columns, purlins and bracing against loads, stability, deflection and connectio"
+    },
+    {
+      "id": "122",
+      "type": "text",
+      "group": "案例",
+      "label": "③ Simplify details and construction interfaces."
+    },
+    {
+      "id": "123",
+      "type": "text",
+      "group": "案例",
+      "label": "Compare connections, prefabrication and erection arrangements. Review opportunities to reduce u"
+    },
+    {
+      "id": "124",
+      "type": "text",
+      "group": "案例",
+      "label": "Turn confirmed decisions into procurement requirements"
+    },
+    {
+      "id": "125",
+      "type": "text",
+      "group": "案例",
+      "label": "Before quantities and specifications are finalized for procurement, the qualified local design "
+    },
+    {
+      "id": "126",
+      "type": "text",
+      "group": "案例",
+      "label": "Hypothetical before-and-after estimate · USD"
+    },
+    {
+      "id": "127",
+      "type": "text",
+      "group": "案例",
+      "label": "Item"
+    },
+    {
+      "id": "128",
+      "type": "text",
+      "group": "案例",
+      "label": "Initial"
+    },
+    {
+      "id": "129",
+      "type": "text",
+      "group": "案例",
+      "label": "Optimized*"
+    },
+    {
+      "id": "130",
+      "type": "text",
+      "group": "案例",
+      "label": "Area / use"
+    },
+    {
+      "id": "131",
+      "type": "text",
+      "group": "案例",
+      "label": "20,000 m² / storage"
+    },
+    {
+      "id": "132",
+      "type": "text",
+      "group": "案例",
+      "label": "Unchanged"
+    },
+    {
+      "id": "133",
+      "type": "text",
+      "group": "案例",
+      "label": "Primary & secondary steel"
+    },
+    {
+      "id": "134",
+      "type": "text",
+      "group": "案例",
+      "label": "1,024 tonnes"
+    },
+    {
+      "id": "135",
+      "type": "text",
+      "group": "案例",
+      "label": "906 tonnes"
+    },
+    {
+      "id": "136",
+      "type": "text",
+      "group": "案例",
+      "label": "Fabricated steel supply"
+    },
+    {
+      "id": "137",
+      "type": "text",
+      "group": "案例",
+      "label": "$1,536,000"
+    },
+    {
+      "id": "138",
+      "type": "text",
+      "group": "案例",
+      "label": "$1,359,000"
+    },
+    {
+      "id": "139",
+      "type": "text",
+      "group": "案例",
+      "label": "Transport & erection"
+    },
+    {
+      "id": "140",
+      "type": "text",
+      "group": "案例",
+      "label": "$412,800"
+    },
+    {
+      "id": "141",
+      "type": "text",
+      "group": "案例",
+      "label": "$374,600"
+    },
+    {
+      "id": "142",
+      "type": "text",
+      "group": "案例",
+      "label": "Other works & allowances"
+    },
+    {
+      "id": "143",
+      "type": "text",
+      "group": "案例",
+      "label": "$1,137,500"
+    },
+    {
+      "id": "144",
+      "type": "text",
+      "group": "案例",
+      "label": "$1,137,500*"
+    },
+    {
+      "id": "145",
+      "type": "text",
+      "group": "案例",
+      "label": "Illustrative total budget"
+    },
+    {
+      "id": "146",
+      "type": "text",
+      "group": "案例",
+      "label": "$3,086,300"
+    },
+    {
+      "id": "147",
+      "type": "text",
+      "group": "案例",
+      "label": "$2,871,100"
+    },
+    {
+      "id": "148",
+      "type": "text",
+      "group": "案例",
+      "label": "$215,200 / approximately 7.0%"
+    },
+    {
+      "id": "149",
+      "type": "text",
+      "group": "案例",
+      "label": "Estimated budget reduction under these fictional assumptions, with 11.5% less steel. Not a veri"
+    },
+    {
+      "id": "150",
+      "type": "text",
+      "group": "案例",
+      "label": "The value: review the design before placing an order. Explore savings through efficient structu"
+    },
+    {
+      "id": "151",
+      "type": "text",
+      "group": "案例",
+      "label": "Discuss your steel building project ↗"
+    },
+    {
+      "id": "152",
+      "type": "text",
+      "group": "案例",
+      "label": "*All project details, quantities, rates and findings are fictional. No structural design or cal"
+    },
+    {
+      "id": "160",
+      "type": "text",
+      "group": "工程经验",
+      "label": "Guangzhou Baiyun International Airport"
+    },
+    {
+      "id": "161",
+      "type": "text",
+      "group": "工程经验",
+      "label": "AVIATION"
+    },
+    {
+      "id": "162",
+      "type": "text",
+      "group": "工程经验",
+      "label": "Guangzhou Asian Games Velodrome"
+    },
+    {
+      "id": "163",
+      "type": "text",
+      "group": "工程经验",
+      "label": "SPORTS"
+    },
+    {
+      "id": "164",
+      "type": "text",
+      "group": "工程经验",
+      "label": "Kunming South Railway Station"
+    },
+    {
+      "id": "165",
+      "type": "text",
+      "group": "工程经验",
+      "label": "TRANSPORT"
+    },
+    {
+      "id": "166",
+      "type": "text",
+      "group": "工程经验",
+      "label": "Zhongshan Expo Center"
+    },
+    {
+      "id": "167",
+      "type": "text",
+      "group": "工程经验",
+      "label": "EXHIBITION"
+    },
+    {
+      "id": "196",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "05 / Let’s start a conversation"
+    },
+    {
+      "id": "197",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "Let’s discuss"
+    },
+    {
+      "id": "198",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "your next project."
+    },
+    {
+      "id": "199",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "Tell us about your project, share an existing design or outline the materials you need. We can "
+    },
+    {
+      "id": "200",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "Material selection and specification questions"
+    },
+    {
+      "id": "201",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "New supplier sourcing or existing supplier coordination"
+    },
+    {
+      "id": "202",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "Long-term procurement support in China"
+    },
+    {
+      "id": "203",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "We use the details you submit to respond to your inquiry and follow up on your project. Please "
+    },
+    {
+      "id": "204",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "Your name *"
+    },
+    {
+      "id": "205",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "Work email *"
+    },
+    {
+      "id": "206",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "Company"
+    },
+    {
+      "id": "207",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "Country / region *"
+    },
+    {
+      "id": "208",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "What are you planning to source? *"
+    },
+    {
+      "id": "209",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "Your inquiry will be sent to our team. Fields marked * are required."
+    },
+    {
+      "id": "210",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "Send inquiry"
+    },
+    {
+      "id": "211",
+      "type": "text",
+      "group": "页脚",
+      "label": "©"
+    },
+    {
+      "id": "212",
+      "type": "text",
+      "group": "页脚",
+      "label": "2026"
+    },
+    {
+      "id": "213",
+      "type": "text",
+      "group": "页脚",
+      "label": "BuildWise · 劳智源建筑顾问工作室"
+    },
+    {
+      "id": "214",
+      "type": "text",
+      "group": "页脚",
+      "label": "Engineering insight. Practical sourcing. Long-term partnership."
+    },
+    {
+      "id": "215",
+      "type": "text",
+      "group": "页面标题与搜索摘要",
+      "label": "搜索摘要"
+    },
+    {
+      "id": "216",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · BW"
+    },
+    {
+      "id": "217",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · English"
+    },
+    {
+      "id": "218",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · 中文"
+    },
+    {
+      "id": "219",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · العربية"
+    },
+    {
+      "id": "220",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · Français"
+    },
+    {
+      "id": "221",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · Español"
+    },
+    {
+      "id": "222",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · Why us"
+    },
+    {
+      "id": "223",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · Services"
+    },
+    {
+      "id": "224",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · Example"
+    },
+    {
+      "id": "225",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · Experience"
+    },
+    {
+      "id": "226",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · How we work"
+    },
+    {
+      "id": "227",
+      "type": "link",
+      "group": "品牌与导航",
+      "label": "链接地址 · Discuss your project ↗"
+    },
+    {
+      "id": "228",
+      "type": "link",
+      "group": "首页首屏",
+      "label": "链接地址 · Discuss your project"
+    },
+    {
+      "id": "229",
+      "type": "link",
+      "group": "首页首屏",
+      "label": "链接地址 · See a sourcing example"
+    },
+    {
+      "id": "231",
+      "type": "link",
+      "group": "案例",
+      "label": "链接地址 · Discuss your steel building project ↗"
+    },
+    {
+      "id": "232",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "提交中提示"
+    },
+    {
+      "id": "233",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "提交成功提示"
+    },
+    {
+      "id": "234",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "提交失败提示"
+    },
+    {
+      "id": "235",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "离线提示"
+    },
+    {
+      "id": "236",
+      "type": "text",
+      "group": "联系与询盘",
+      "label": "输入框提示"
+    },
+    {
+      "id": "237",
+      "type": "text",
+      "group": "首屏介绍",
+      "label": "Structural advice · Steel design optimization · Sourcing support"
+    },
+    {
+      "id": "238",
+      "type": "text",
+      "group": "首屏介绍",
+      "label": "BuildWise"
+    },
+    {
+      "id": "239",
+      "type": "text",
+      "group": "首屏介绍",
+      "label": "draws on twenty years of steel structure design experience to offer dr"
+    },
+    {
+      "id": "240",
+      "type": "text",
+      "group": "首屏介绍",
+      "label": "Practical recommendations informed by structural behaviour, safety, fa"
+    },
+    {
+      "id": "241",
+      "type": "text",
+      "group": "首屏介绍",
+      "label": "For owners, design teams, contractors and procurement teams."
+    },
+    {
+      "id": "248",
+      "type": "text",
+      "group": "服务范围",
+      "label": "01 / What we do"
+    },
+    {
+      "id": "249",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Structural advice."
+    },
+    {
+      "id": "250",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Materials and sourcing support."
+    },
+    {
+      "id": "251",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Six services covering drawings, structural options, materials and supp"
+    },
+    {
+      "id": "252",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Structural drawing review"
+    },
+    {
+      "id": "253",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Review layouts, load paths, members, connections and design assumption"
+    },
+    {
+      "id": "254",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Steel design optimization"
+    },
+    {
+      "id": "255",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Compare structural systems, member sizes, connections and steel quanti"
+    },
+    {
+      "id": "256",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Specialist analysis & support"
+    },
+    {
+      "id": "257",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Provide or coordinate calculations, connection studies and finite elem"
+    },
+    {
+      "id": "258",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Materials & performance review"
+    },
+    {
+      "id": "259",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Clarify material performance, specifications and scope of supply. Comp"
+    },
+    {
+      "id": "260",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Supplier & quotation comparison"
+    },
+    {
+      "id": "261",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Compare supplier documentation, technical responses, configurations, s"
+    },
+    {
+      "id": "262",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Procurement & project coordination"
+    },
+    {
+      "id": "263",
+      "type": "text",
+      "group": "服务范围",
+      "label": "Support technical discussions, sample confirmation and order follow-up"
+    },
+    {
+      "id": "264",
+      "type": "text",
+      "group": "工作室与工程经验",
+      "label": "02 / The studio & engineering experience"
+    },
+    {
+      "id": "265",
+      "type": "text",
+      "group": "工作室与工程经验",
+      "label": "Twenty years in steel design."
+    },
+    {
+      "id": "266",
+      "type": "text",
+      "group": "工作室与工程经验",
+      "label": "Experience beyond the drawings."
+    },
+    {
+      "id": "267",
+      "type": "text",
+      "group": "工作室与工程经验",
+      "label": "Founded by a structural designer with experience in concrete structure"
+    },
+    {
+      "id": "268",
+      "type": "text",
+      "group": "工作室与工程经验",
+      "label": "Work on airports, railway hubs and major sports venues informs our att"
+    },
+    {
+      "id": "269",
+      "type": "text",
+      "group": "工作室与工程经验",
+      "label": "Selected projects involving the founder. See each project for the stat"
+    },
+    {
+      "id": "282",
+      "type": "text",
+      "group": "合作流程",
+      "label": "03 / How we work"
+    },
+    {
+      "id": "283",
+      "type": "text",
+      "group": "合作流程",
+      "label": "Start with a specific need."
+    },
+    {
+      "id": "284",
+      "type": "text",
+      "group": "合作流程",
+      "label": "Build the right support."
+    },
+    {
+      "id": "285",
+      "type": "text",
+      "group": "合作流程",
+      "label": "Understand the need, then agree on scope, deliverables, timing and fee"
+    },
+    {
+      "id": "286",
+      "type": "text",
+      "group": "合作流程",
+      "label": "Share the project question"
+    },
+    {
+      "id": "287",
+      "type": "text",
+      "group": "合作流程",
+      "label": "Tell us the location, stage, drawings or material needs, and the issue"
+    },
+    {
+      "id": "288",
+      "type": "text",
+      "group": "合作流程",
+      "label": "Agree work & fees"
+    },
+    {
+      "id": "289",
+      "type": "text",
+      "group": "合作流程",
+      "label": "Confirm information needs, scope, deliverables, timing, responsibiliti"
+    },
+    {
+      "id": "290",
+      "type": "text",
+      "group": "合作流程",
+      "label": "Analyze & collaborate"
+    },
+    {
+      "id": "291",
+      "type": "text",
+      "group": "合作流程",
+      "label": "Review drawings and options, or support material selection, supplier d"
+    },
+    {
+      "id": "292",
+      "type": "text",
+      "group": "合作流程",
+      "label": "Discuss findings & next steps"
+    },
+    {
+      "id": "293",
+      "type": "text",
+      "group": "合作流程",
+      "label": "Review recommendations and outstanding checks. Agree further work if n"
+    },
+    {
+      "id": "294",
+      "type": "text",
+      "group": "常见问题",
+      "label": "04 / Frequently asked questions"
+    },
+    {
+      "id": "295",
+      "type": "text",
+      "group": "常见问题",
+      "label": "A clearer brief starts here."
+    },
+    {
+      "id": "296",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Have a project-specific question? Contact us by email or WhatsApp."
+    },
+    {
+      "id": "297",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Can I commission a drawing review without sourcing?"
+    },
+    {
+      "id": "298",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Yes. Drawing reviews, structural optimization and specialist technical"
+    },
+    {
+      "id": "299",
+      "type": "text",
+      "group": "常见问题",
+      "label": "What structures do you cover, and can you advise on safety?"
+    },
+    {
+      "id": "300",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Steel structures are our main focus, with experience in concrete struc"
+    },
+    {
+      "id": "301",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Can you work alongside our existing designer?"
+    },
+    {
+      "id": "302",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Yes. We can provide additional technical input and discuss it with you"
+    },
+    {
+      "id": "303",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Can overseas projects be supported remotely?"
+    },
+    {
+      "id": "304",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Yes, using drawings, models, calculations and online meetings. Site ch"
+    },
+    {
+      "id": "305",
+      "type": "text",
+      "group": "常见问题",
+      "label": "What do you need to start? Is there a minimum order?"
+    },
+    {
+      "id": "306",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Start with location, use, stage and the question; documents can follow"
+    },
+    {
+      "id": "307",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Will optimization always reduce steel weight or cost?"
+    },
+    {
+      "id": "308",
+      "type": "text",
+      "group": "常见问题",
+      "label": "No. Safety and performance come first, and critical areas may need str"
+    },
+    {
+      "id": "309",
+      "type": "text",
+      "group": "常见问题",
+      "label": "How are fees and payments arranged?"
+    },
+    {
+      "id": "310",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Fees reflect difficulty, information, depth and timing, with payment m"
+    },
+    {
+      "id": "311",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Will our drawings stay confidential?"
+    },
+    {
+      "id": "312",
+      "type": "text",
+      "group": "常见问题",
+      "label": "Information is used for assessing needs and agreed services. External "
+    }
+  ],
+  "values": {
+    "0": "BuildWise — Engineering Advisory & Materials Sourcing",
+    "1": "BW",
+    "2": "BuildWise",
+    "3": "Structural Advice & Materials Sourcing",
+    "4": "🌐 English",
+    "5": "English",
+    "6": "中文",
+    "7": "العربية",
+    "8": "Français",
+    "9": "Español",
+    "10": "Menu",
+    "11": "FAQ",
+    "12": "Services",
+    "13": "Design example",
+    "14": "Experience",
+    "15": "How we work",
+    "16": "Discuss your project ↗",
+    "18": "Design insight.",
+    "19": "Smarter sourcing.",
+    "20": "Better project decisions.",
+    "24": "Discuss your project",
+    "25": "↗",
+    "26": "See a sourcing example",
+    "28": "FROM PROJECT REQUIREMENTS TO PROCUREMENT",
+    "29": "01 / REQUIREMENTS",
+    "30": "02 / MATERIALS",
+    "31": "03 / COORDINATION",
+    "32": "ENGINEERING-INFORMED SOURCING",
+    "33": "Built on understanding.",
+    "34": "CHINA → YOUR PROJECT",
+    "110": "ILLUSTRATIVE PROJECT SCENARIO",
+    "111": "Steel building design review / Illustrative estimate",
+    "112": "Optimize the structural design.",
+    "113": "Explore construction cost savings.",
+    "114": "A hypothetical 20,000 m² single-storey warehouse in an overseas logistics park. An illustration of our method, not a delivered client project.",
+    "115": "The brief and initial scheme",
+    "116": "The owner needs a warehouse that accommodates storage operations and equipment, meets local requirements and stays within budget. Before procurement, the preliminary column grid, member sizes and connection details are reviewed for operational suitability, standardization and opportunities to simplify fabrication and erection.",
+    "117": "Our proposed review",
+    "118": "① Compare grids and spans.",
+    "119": "Explore arrangements that preserve confirmed circulation, storage and equipment clearances. Evaluate load paths and member demands rather than simply increasing section sizes.",
+    "120": "② Refine member configurations.",
+    "121": "Consider beams, columns, purlins and bracing against loads, stability, deflection and connection requirements. Identify opportunities to standardize sections and avoid over-specification.",
+    "122": "③ Simplify details and construction interfaces.",
+    "123": "Compare connections, prefabrication and erection arrangements. Review opportunities to reduce unnecessary complexity and member variation against supplier fabrication and transport capabilities.",
+    "124": "Turn confirmed decisions into procurement requirements",
+    "125": "Before quantities and specifications are finalized for procurement, the qualified local design team must verify the proposed design through structural analysis, confirm code compliance and obtain any required approvals. Review the implications for foundations, cladding and erection so that steel savings do not create additional costs elsewhere.",
+    "126": "Hypothetical before-and-after estimate · USD",
+    "127": "Item",
+    "128": "Initial",
+    "129": "Optimized*",
+    "130": "Area / use",
+    "131": "20,000 m² / storage",
+    "132": "Unchanged",
+    "133": "Primary & secondary steel",
+    "134": "1,024 tonnes",
+    "135": "906 tonnes",
+    "136": "Fabricated steel supply",
+    "137": "$1,536,000",
+    "138": "$1,359,000",
+    "139": "Transport & erection",
+    "140": "$412,800",
+    "141": "$374,600",
+    "142": "Other works & allowances",
+    "143": "$1,137,500",
+    "144": "$1,137,500*",
+    "145": "Illustrative total budget",
+    "146": "$3,086,300",
+    "147": "$2,871,100",
+    "148": "$215,200 / approximately 7.0%",
+    "149": "Estimated budget reduction under these fictional assumptions, with 11.5% less steel. Not a verified outcome or a savings commitment.",
+    "150": "The value: review the design before placing an order. Explore savings through efficient structural arrangements and construction planning while maintaining required performance.",
+    "151": "Discuss your steel building project ↗",
+    "152": "*All project details, quantities, rates and findings are fictional. No structural design or calculation has been performed. Steel supply uses an illustrative uniform rate of $1,500/tonne, not a market quotation; transport and erection figures are budget assumptions. The example assumes compliance with applicable loads, wind and seismic requirements, stability, deflection, fire, durability and operational needs, with other costs including foundations and enclosure unchanged. Each assumption requires verification. Actual optimization requires complete information, structural analysis, a review of total project costs and qualified local confirmation, and may incur additional design or implementation costs.",
+    "160": "Guangzhou Baiyun International Airport",
+    "161": "AVIATION",
+    "162": "Guangzhou Asian Games Velodrome",
+    "163": "SPORTS",
+    "164": "Kunming South Railway Station",
+    "165": "TRANSPORT",
+    "166": "Zhongshan Expo Center",
+    "167": "EXHIBITION",
+    "196": "05 / Let’s start a conversation",
+    "197": "Let’s discuss",
+    "198": "your next project.",
+    "199": "Tell us about your project, share an existing design or outline the materials you need. We can discuss where technical advice and sourcing support would be most useful.",
+    "200": "Material selection and specification questions",
+    "201": "New supplier sourcing or existing supplier coordination",
+    "202": "Long-term procurement support in China",
+    "203": "We use the details you submit to respond to your inquiry and follow up on your project. Please do not include confidential drawings or sensitive personal information.",
+    "204": "Your name *",
+    "205": "Work email *",
+    "206": "Company",
+    "207": "Country / region *",
+    "208": "What are you planning to source? *",
+    "209": "Your inquiry will be sent to our team. Fields marked * are required.",
+    "210": "Send inquiry",
+    "211": "©",
+    "212": "2026",
+    "213": "BuildWise · 劳智源建筑顾问工作室",
+    "214": "Engineering insight. Practical sourcing. Long-term partnership.",
+    "215": "Engineering advisory and building materials sourcing from China. Design option reviews, supplier comparisons and procurement coordination for overseas project teams.",
+    "216": "#",
+    "217": "index.html",
+    "218": "index-zh.html",
+    "219": "index-ar.html",
+    "220": "index-fr.html",
+    "221": "index-es.html",
+    "222": "#faq",
+    "223": "#services",
+    "224": "#example",
+    "225": "#experience",
+    "226": "#process",
+    "227": "#contact",
+    "228": "#contact",
+    "229": "#example",
+    "231": "#contact",
+    "232": "Sending…",
+    "233": "Thank you. Your inquiry has been received. Our team will follow up using the contact details you provided.",
+    "234": "Your inquiry could not be sent. Please check your connection and try again.",
+    "235": "Please open the website through its server address to send your inquiry.",
+    "236": "Materials, quantities, project location, target timeline, and the support you need...",
+    "237": "Structural advice · Steel design optimization · Sourcing support",
+    "238": "BuildWise",
+    "239": "draws on twenty years of steel structure design experience to offer drawing reviews, structural advice, material selection and sourcing support from China.",
+    "240": "Practical recommendations informed by structural behaviour, safety, fabrication, erection and overall cost.",
+    "241": "For owners, design teams, contractors and procurement teams.",
+    "248": "01 / What we do",
+    "249": "Structural advice.",
+    "250": "Materials and sourcing support.",
+    "251": "Six services covering drawings, structural options, materials and suppliers, commissioned to suit your needs.",
+    "252": "Structural drawing review",
+    "253": "Review layouts, load paths, members, connections and design assumptions. Flag safety questions needing further checks and provide technical recommendations.",
+    "254": "Steel design optimization",
+    "255": "Compare structural systems, member sizes, connections and steel quantities alongside fabrication, transport and erection requirements.",
+    "256": "Specialist analysis & support",
+    "257": "Provide or coordinate calculations, connection studies and finite element analysis as needed, drawing on specialist collaborators for complex or multidisciplinary issues.",
+    "258": "Materials & performance review",
+    "259": "Clarify material performance, specifications and scope of supply. Compare alternatives against safety, use, construction and maintenance requirements.",
+    "260": "Supplier & quotation comparison",
+    "261": "Compare supplier documentation, technical responses, configurations, supply scope and lead times, highlighting differences and outstanding questions.",
+    "262": "Procurement & project coordination",
+    "263": "Support technical discussions, sample confirmation and order follow-up; coordinate suppliers, logistics partners and specialist services within the agreed scope.",
+    "264": "02 / The studio & engineering experience",
+    "265": "Twenty years in steel design.",
+    "266": "Experience beyond the drawings.",
+    "267": "Founded by a structural designer with experience in concrete structures and a long-standing focus on steel analysis, design optimization and coordination between design and construction.",
+    "268": "Work on airports, railway hubs and major sports venues informs our attention to structural schemes, critical connections and the realities of construction.",
+    "269": "Selected projects involving the founder. See each project for the stated role and scope.",
+    "282": "03 / How we work",
+    "283": "Start with a specific need.",
+    "284": "Build the right support.",
+    "285": "Understand the need, then agree on scope, deliverables, timing and fees.",
+    "286": "Share the project question",
+    "287": "Tell us the location, stage, drawings or material needs, and the issue you want to resolve.",
+    "288": "Agree work & fees",
+    "289": "Confirm information needs, scope, deliverables, timing, responsibilities, fees and payment milestones.",
+    "290": "Analyze & collaborate",
+    "291": "Review drawings and options, or support material selection, supplier discussions and procurement as agreed.",
+    "292": "Discuss findings & next steps",
+    "293": "Review recommendations and outstanding checks. Agree further work if needs change or other specialists are required.",
+    "294": "04 / Frequently asked questions",
+    "295": "A clearer brief starts here.",
+    "296": "Have a project-specific question? Contact us by email or WhatsApp.",
+    "297": "Can I commission a drawing review without sourcing?",
+    "298": "Yes. Drawing reviews, structural optimization and specialist technical advice can each be commissioned independently.",
+    "299": "What structures do you cover, and can you advise on safety?",
+    "300": "Steel structures are our main focus, with experience in concrete structures too. We review drawings and raise safety questions and improvement options. Statutory reviews, professional sign-off and formal safety assessments require appropriately authorized professionals or bodies in the project location.",
+    "301": "Can you work alongside our existing designer?",
+    "302": "Yes. We can provide additional technical input and discuss it with your designer, fabricator or contractor. Changes to the original design are confirmed by the responsible parties under applicable procedures.",
+    "303": "Can overseas projects be supported remotely?",
+    "304": "Yes, using drawings, models, calculations and online meetings. Site checks, testing or other specialists can be arranged by separate agreement where needed.",
+    "305": "What do you need to start? Is there a minimum order?",
+    "306": "Start with location, use, stage and the question; documents can follow. Technical advice does not require a material purchase. Order quantities and delivery terms depend on the supplier.",
+    "307": "Will optimization always reduce steel weight or cost?",
+    "308": "No. Safety and performance come first, and critical areas may need strengthening. Better connections, simpler fabrication and erection, and reduced implementation risks are also valuable outcomes.",
+    "309": "How are fees and payments arranged?",
+    "310": "Fees reflect difficulty, information, depth and timing, with payment milestones agreed before starting. Additional work, travel and third-party costs are confirmed separately.",
+    "311": "Will our drawings stay confidential?",
+    "312": "Information is used for assessing needs and agreed services. External specialist involvement requires agreement on sharing and confidentiality. Separate confidentiality terms are available; identifiable non-public client material is not published without permission."
+  }
+}
