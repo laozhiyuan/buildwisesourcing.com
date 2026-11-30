@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "buildwisesourcing-com",
+  "main": "cloudflare/online-worker.mjs",
+  "compatibility_date": "2026-11-27",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./public-online",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "durable_objects": {"bindings":[{"name":"CMS","class_name":"BuildWiseCMS"}]},
+  "migrations": [{"tag":"v1","new_sqlite_classes":["BuildWiseCMS"]}],
+  "rules": [{"type":"Text","globs":["**/cms/*.html"],"fallthrough":true}]
+}

@@ -1,0 +1,7 @@
+{
+  "username": "admin",
+  "algorithm": "PBKDF2-SHA256",
+  "iterations": 100000,
+  "salt": "a903f6f800c18df803de3dadf43017e0",
+  "hash": "8d85c2bd7c54326d7c520772935d995e690cf27bd902c8655edd0fccb4efced5"
+}

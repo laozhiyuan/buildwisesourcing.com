@@ -1,0 +1,12 @@
+import en from '../cms/en.html';
+import zh from '../cms/zh-CN.html';
+import fr from '../cms/fr.html';
+import es from '../cms/es.html';
+import ar from '../cms/ar.html';
+import enSchema from '../cms/en.json';
+import zhSchema from '../cms/zh-CN.json';
+import frSchema from '../cms/fr.json';
+import esSchema from '../cms/es.json';
+import arSchema from '../cms/ar.json';
+export const templates={en,'zh-CN':zh,fr,es,ar};
+export const schemas={en:enSchema,'zh-CN':zhSchema,fr:frSchema,es:esSchema,ar:arSchema};
