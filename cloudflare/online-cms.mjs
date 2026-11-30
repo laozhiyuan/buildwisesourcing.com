@@ -4,6 +4,7 @@ import createProjects from '../projects.cjs';
 import createRenderer from '../site-renderer.cjs';
 import contactsModule from '../contacts.cjs';
 import studio from '../studio-pages.cjs';
+import analytics from '../analytics.cjs';
 import initial from './initial-content.json';
 import bootstrap from './bootstrap-auth.json';
 import {templates,schemas} from './online-templates.mjs';
@@ -88,7 +89,7 @@ export class BuildWiseCMS extends DurableObject {
   const result=this.tail.then(()=>this.handle(request)).catch(e=>{if(!e.status)console.error('CMS request failed',e.name,e.message);return json(e.status||500,{error:e.status?e.message:'服务器暂时无法处理请求，请稍后再试。'});});
   this.tail=result.then(()=>undefined,()=>undefined);return result;
  }
- html(value,draft=false){return new Response(value,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store',...(draft?{'X-Robots-Tag':'noindex, nofollow'}:{})}});}
+ html(value,draft=false,request){let editor=false;try{if(request){this.session(request);editor=true;}}catch{}if(draft||editor)value=analytics.strip(value);return new Response(value,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store',...(draft?{'X-Robots-Tag':'noindex, nofollow'}:{})}});}
  async handle(request){
   const url=new URL(request.url),route=url.pathname,method=request.method,ip=(request.headers.get('CF-Connecting-IP')||'local').slice(0,100);
   if(!['GET','HEAD','POST','PUT','DELETE'].includes(method))error(405,'不支持此请求方式。');
@@ -176,9 +177,9 @@ export class BuildWiseCMS extends DurableObject {
   if(method!=='GET'&&method!=='HEAD')error(405,'不支持此请求方式。');
   if(/^\/media\/[a-f0-9]+\.(png|jpg|webp)$/.test(route))return this.image(route.slice('/media/'.length),method);
   if(route==='/preview'){this.session(request);const locale=url.searchParams.get('lang')||'en';if(!LOCALES[locale])error(404,'语言不存在。');return this.html(this.render(locale,true),true);}
-  if(['/privacy','/service-terms'].includes(route)){const locale=url.searchParams.get('lang')||'en';if(!LOCALES[locale])error(404,'语言不存在。');return this.html(studio.page(route,locale,this.getSetting('contacts')));}
-  const project=this.projects.publicPage(url);if(project!==null)return this.html(studio.decorate(project,url.searchParams.get('lang')||'en').replace('</head>','<script src="/language.js"></script></head>'));
-  const locale=Object.keys(LOCALES).find(k=>route==='/'+LOCALES[k]||(route==='/'&&k==='en'));if(locale)return this.html(this.render(locale));
+  if(['/privacy','/service-terms'].includes(route)){const locale=url.searchParams.get('lang')||'en';if(!LOCALES[locale])error(404,'语言不存在。');return this.html(studio.page(route,locale,this.getSetting('contacts')),false,request);}
+  const project=this.projects.publicPage(url);if(project!==null)return this.html(studio.decorate(project,url.searchParams.get('lang')||'en').replace('</head>','<script src="/language.js"></script></head>'),false,request);
+  const locale=Object.keys(LOCALES).find(k=>route==='/'+LOCALES[k]||(route==='/'&&k==='en'));if(locale)return this.html(this.render(locale),false,request);
   error(404,'页面不存在。');
  }
  async upload(request){

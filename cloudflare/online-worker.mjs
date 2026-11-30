@@ -1,6 +1,6 @@
 import {BuildWiseCMS} from './online-cms.mjs';
 export {BuildWiseCMS};
-const styles=['/visual-refinement.css','/projects.css','/language.js','/site-enhancements.js','/site-client.js','/favicon.svg','/robots.txt'];
+const styles=['/visual-refinement.css','/projects.css','/analytics.js','/analytics.css','/language.js','/site-enhancements.js','/site-client.js','/favicon.svg','/robots.txt'];
 const adminRoutes=new Set(['/admin','/admin/','/admin.html','/admin/index.html']);
 const notFound=()=>new Response('Page not found',{status:404,headers:{'Content-Type':'text/plain; charset=utf-8'}});
 function protect(response,{admin=false,dynamic=false,head=false}={}){

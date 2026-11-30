@@ -157,7 +157,7 @@
         ],
         [
           "浏览器存储与访问记录",
-          "网站在您的浏览器中保存手动选择的语言，供下次访问使用；可通过清除网站本地存储重置。后台登录使用必要的会话 Cookie。本网站未配置第三方访问统计或广告跟踪工具；网站托管及通信平台可能按各自设置处理 IP 地址、访问时间等技术记录。"
+          "网站在浏览器中保存语言选择和统计偏好，统计选择最多保留180天；后台登录使用必要的会话 Cookie。只有在您允许后，正式网站才加载 Google Analytics 4，用于了解访问来源、页面浏览、设备与大致地区，以及联系按钮点击。Google 可能设置统计 Cookie 并按其隐私政策处理数据；我们不启用广告个性化，自定义联系事件仅记录平台和位置，不包含邮箱地址、电话号码或项目资料。您可通过页脚“统计偏好”拒绝或撤回同意，停止后续统计并清除本网站可访问的 GA Cookie。网站托管和通信平台也可能处理 IP 地址、访问时间等技术记录。"
         ],
         [
           "外部图片与社交平台",
@@ -374,7 +374,7 @@
         ],
         [
           "Browser storage & technical records",
-          "The site stores your manually selected language locally in your browser for future visits; clearing site storage resets it. Admin sign-in uses a necessary session cookie. No third-party analytics or advertising trackers are configured. Hosting and communication providers may process IP addresses, access times and other technical records under their own settings."
+          "The site stores language and analytics choices locally; the analytics preference is retained for up to 180 days. Admin sign-in uses a necessary session cookie. Google Analytics 4 loads on the production site only after you allow it, to measure traffic sources, page visits, devices, approximate region and contact-button clicks. Google may set analytics cookies and process information under its privacy policy. We do not enable advertising personalization. Our custom contact events contain only platform and position, not email addresses, phone numbers or project documents. Use Analytics preferences in the footer to decline or withdraw consent, stop further analytics and clear GA cookies accessible to this site. Hosting and communication providers may also process IP addresses, access times and technical records."
         ],
         [
           "External images & social platforms",
@@ -591,7 +591,7 @@
         ],
         [
           "Stockage du navigateur et données techniques",
-          "Le choix manuel de langue est mémorisé localement et peut être réinitialisé en effaçant les données du site. Un cookie de session est nécessaire à l’administration. Aucun outil tiers d’analyse ou de suivi publicitaire n’est configuré. Hébergeurs et plateformes de communication peuvent traiter adresses IP, horaires et données techniques selon leurs réglages."
+          "Le site mémorise la langue et les préférences statistiques ; ce choix est conservé au maximum 180 jours. Un cookie de session est nécessaire à l’administration. Google Analytics 4 est chargé sur le site de production uniquement après votre accord pour mesurer provenance, visites, appareils, région approximative et clics de contact. Google peut déposer des cookies et traiter des données selon sa politique. La personnalisation publicitaire n’est pas activée. Nos événements de contact indiquent seulement plateforme et position, sans e-mail, téléphone ni documents de projet. Les Préférences statistiques du pied de page permettent de refuser ou retirer le consentement, arrêter les mesures et effacer les cookies GA accessibles au site. Les prestataires techniques peuvent aussi traiter IP, horaires et journaux."
         ],
         [
           "Images externes et réseaux sociaux",
@@ -808,7 +808,7 @@
         ],
         [
           "Almacenamiento y registros técnicos",
-          "El idioma elegido manualmente se guarda en su navegador; puede restablecerlo borrando los datos del sitio. La administración usa una cookie de sesión necesaria. No hay herramientas de análisis de terceros ni seguimiento publicitario configurados. El alojamiento y las plataformas de comunicación pueden procesar IP, horarios y registros técnicos según sus ajustes."
+          "El sitio guarda idioma y preferencias estadísticas; esta elección se conserva hasta 180 días. El acceso al administrador utiliza una cookie de sesión necesaria. Google Analytics 4 solo se carga en el sitio de producción tras su consentimiento para medir procedencia, visitas, dispositivos, región aproximada y clics de contacto. Google puede usar cookies y tratar datos según su política. No activamos personalización publicitaria. Nuestros eventos de contacto solo indican plataforma y posición, sin correo, teléfono ni documentos. Puede rechazar o retirar el consentimiento desde Preferencias de estadísticas del pie, detener mediciones y eliminar cookies GA accesibles al sitio. Los proveedores técnicos también pueden tratar IP, horarios y registros."
         ],
         [
           "Imágenes y plataformas externas",
@@ -1025,7 +1025,7 @@
         ],
         [
           "تخزين المتصفح والسجلات التقنية",
-          "يُحفظ اختيار اللغة اليدوي محليًا ويمكن إعادة ضبطه بحذف بيانات الموقع. تستخدم الإدارة ملف ارتباط ضروريًا للجلسة. لا توجد أدوات تحليلات خارجية أو تتبع إعلاني مهيأة. قد تعالج الاستضافة ومنصات التواصل عنوان IP ووقت الزيارة وسجلات تقنية حسب إعداداتها."
+          "يحفظ الموقع اللغة وخيار الإحصاءات محليًا لمدة تصل إلى 180 يومًا، وتستخدم الإدارة ملف جلسة ضروريًا. يُحمّل Google Analytics 4 على الموقع الفعلي فقط بعد موافقتك لقياس مصادر الزيارة والصفحات والأجهزة والمنطقة التقريبية ونقرات التواصل. قد تستخدم Google ملفات إحصائية وتعالج البيانات وفق سياستها. لا نفعل تخصيص الإعلانات، وأحداث التواصل المخصصة تسجل المنصة والموقع فقط دون البريد أو الهاتف أو ملفات المشروع. يمكن رفض الإحصاءات أو سحب الموافقة من تفضيلات الإحصاءات في التذييل لإيقاف القياس وحذف ملفات GA التي يستطيع الموقع الوصول إليها. قد يعالج مقدمو الاستضافة والتواصل عنوان IP وأوقات الوصول والسجلات التقنية."
         ],
         [
           "الصور والمنصات الخارجية",
