@@ -5,3 +5,32 @@
 .image-preview{display:block;max-width:100%;max-height:230px;object-fit:contain;border:1px solid var(--line);margin:16px 0;background:#f4f7ee}.project-admin-card{display:flex;gap:24px;padding:24px 0;border-top:1px solid var(--line);align-items:center}.project-admin-card>img{width:160px;height:110px;object-fit:cover}.project-admin-card h3{margin:0 0 8px}.project-admin-card p{font-size:13px;overflow-wrap:anywhere}.gallery-edit{display:flex;align-items:center;gap:16px;margin-bottom:18px}.gallery-edit img{width:100px;height:80px;object-fit:cover}.gallery-edit label{flex:1;min-width:0}.gallery-edit button{flex-shrink:0}@media(max-width:600px){.project-admin-card,.gallery-edit{flex-wrap:wrap}.project-admin-card>img{width:100%;height:170px}}
 
 .section-editor{border:1px solid #ccd5c8;padding:20px;margin:18px 0;background:#f7f9f3}.section-editor h4{margin-top:0}
+
+@media(max-width:650px){
+ .sidebar{padding:16px}
+ .sidebar nav{flex-wrap:nowrap;overflow-x:auto;gap:6px;margin-top:14px;padding-bottom:5px;scrollbar-width:thin}
+ .sidebar nav button{flex:0 0 auto;min-height:42px;padding:10px 12px;font-size:13px;white-space:nowrap}
+ .sidebar-bottom{margin-top:12px;gap:12px;align-items:center}
+ .sidebar-bottom a,.sidebar-bottom button{min-height:36px;display:flex;align-items:center;font-size:12px}
+ .admin-main{padding:20px 14px}
+ .admin-header{align-items:flex-start;gap:12px;margin-bottom:18px}
+ .admin-header h1{font-size:23px;line-height:1.4}
+ .admin-header>span{overflow-wrap:anywhere}
+ .panel{padding:16px;border-radius:8px}
+ .stats{gap:8px;margin-bottom:18px}
+ .stat{padding:13px 10px}
+ .stat strong{font-size:24px}
+ .stat span{font-size:11px}
+ .toolbar,.search-tools,.editor-footer{gap:10px;flex-wrap:wrap}
+ .editor-actions{width:100%;gap:8px}
+ .editor-actions button{flex:1 1 115px;min-height:44px;font-size:13px}
+ .pagination button,.search-tools button,.toolbar>button{min-height:42px}
+ .field-card{padding:15px}
+ .section-editor{padding:14px;margin-block:14px}
+ dialog{max-width:calc(100% - 20px);max-height:calc(100dvh - 24px);padding:16px}
+ .dialog-head{gap:12px;align-items:flex-start}
+ .login-screen{min-height:100dvh;padding:20px 16px}
+ .login-card{padding:26px 22px;border-radius:12px}
+ .login-card h1{font-size:26px;line-height:1.4}
+ .login-card button{min-height:48px}
+}
