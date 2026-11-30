@@ -1,9 +1,0 @@
-{
-  "name": "buildwise-cloudflare-public",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "deploy": "npx wrangler@4.169.1 deploy",
-    "preview": "npx wrangler@4.169.1 dev"
-  }
-}
