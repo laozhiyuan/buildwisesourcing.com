@@ -5,6 +5,7 @@ import createRenderer from '../site-renderer.cjs';
 import contactsModule from '../contacts.cjs';
 import studio from '../studio-pages.cjs';
 import analytics from '../analytics.cjs';
+import seo from '../seo.cjs';
 import initial from './initial-content.json';
 import bootstrap from './bootstrap-auth.json';
 import {templates,schemas} from './online-templates.mjs';
@@ -96,6 +97,8 @@ export class BuildWiseCMS extends DurableObject {
   if(['POST','PUT','DELETE'].includes(method)&&request.headers.get('origin')!==url.origin)error(403,'请求来源无效。');
   if(this.sweepAt<Date.now()){this.db.prepare('DELETE FROM online_sessions WHERE expires<?').run(Date.now());this.db.prepare('DELETE FROM online_limits WHERE until<?').run(Date.now());this.sweepAt=Date.now()+60000;}
   if(route==='/api/health'&&method==='GET')return json(200,{ok:true,mode:'cloudflare-online'});
+  if(route==='/sitemap.xml'&&['GET','HEAD'].includes(method))return new Response(method==='HEAD'?null:seo.sitemap(this.projects.list()),{headers:{'Content-Type':'application/xml; charset=utf-8','Cache-Control':'no-store'}});
+  if(route==='/robots.txt'&&['GET','HEAD'].includes(method))return new Response(method==='HEAD'?null:seo.robots(),{headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-cache'}});
   if(route==='/api/login'&&method==='POST'){
    if(this.limited('login:'+ip,12,15*60000))error(429,'登录尝试过多，请稍后再试。');
    const data=await body(request,4096),password=text(data.password,500),username=text(data.username,100);
@@ -178,7 +181,7 @@ export class BuildWiseCMS extends DurableObject {
   if(/^\/media\/[a-f0-9]+\.(png|jpg|webp)$/.test(route))return this.image(route.slice('/media/'.length),method);
   if(route==='/preview'){this.session(request);const locale=url.searchParams.get('lang')||'en';if(!LOCALES[locale])error(404,'语言不存在。');return this.html(this.render(locale,true),true);}
   if(['/privacy','/service-terms'].includes(route)){const locale=url.searchParams.get('lang')||'en';if(!LOCALES[locale])error(404,'语言不存在。');return this.html(studio.page(route,locale,this.getSetting('contacts')),false,request);}
-  const project=this.projects.publicPage(url);if(project!==null)return this.html(studio.decorate(project,url.searchParams.get('lang')||'en').replace('</head>','<script src="/language.js"></script></head>'),false,request);
+  const project=this.projects.publicPage(url);if(project!==null)return this.html(studio.decorate(project,url.searchParams.get('lang')||'en',route),false,request);
   const locale=Object.keys(LOCALES).find(k=>route==='/'+LOCALES[k]||(route==='/'&&k==='en'));if(locale)return this.html(this.render(locale),false,request);
   error(404,'页面不存在。');
  }

@@ -1,6 +1,6 @@
 import {BuildWiseCMS} from './online-cms.mjs';
 export {BuildWiseCMS};
-const styles=['/visual-refinement.css','/projects.css','/analytics.js','/analytics.css','/language.js','/site-enhancements.js','/site-client.js','/favicon.svg','/robots.txt'];
+const styles=['/visual-refinement.css','/projects.css','/analytics.js','/analytics.css','/language.js','/site-enhancements.js','/site-client.js','/favicon.svg'];
 const adminRoutes=new Set(['/admin','/admin/','/admin.html','/admin/index.html']);
 const notFound=()=>new Response('Page not found',{status:404,headers:{'Content-Type':'text/plain; charset=utf-8'}});
 function protect(response,{admin=false,dynamic=false,head=false}={}){
@@ -25,7 +25,7 @@ export default {
    const response=saved.status===404?await env.ASSETS.fetch(request):saved;
    return protect(response,{head});
   }
-  if(route==='/'||/^\/index(?:-zh|-fr|-es|-ar)?\.html$/.test(route)||route==='/projects'||route.startsWith('/projects/')||['/privacy','/service-terms','/preview'].includes(route)||route.startsWith('/api/'))return protect(await cms().fetch(request),{dynamic:true,head});
+  if(route==='/'||/^\/index(?:-zh|-fr|-es|-ar)?\.html$/.test(route)||route==='/projects'||route.startsWith('/projects/')||['/privacy','/service-terms','/preview','/sitemap.xml','/robots.txt'].includes(route)||route.startsWith('/api/'))return protect(await cms().fetch(request),{dynamic:true,head});
   return protect(notFound(),{head});
  }
 };
