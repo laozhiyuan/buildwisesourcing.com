@@ -73,7 +73,7 @@ export class BuildWiseCMS extends DurableObject {
   if(!this.getSetting('onlineInitialized'))this.ctx.storage.transactionSync(()=>{
    for(const p of initial.pages)this.db.prepare('INSERT INTO pages(locale,draft,published,version,updated) VALUES(?,?,?,?,?)').run(p.locale,JSON.stringify(p.values),JSON.stringify(p.values),1,new Date().toISOString());
    for(const p of initial.projects)this.db.prepare('INSERT INTO projects(slug,content,cover,gallery,published,position,version) VALUES(?,?,?,?,?,?,1)').run(p.slug,JSON.stringify(p.content),p.cover,JSON.stringify(p.gallery),1,p.position);
-   this.putSetting('appearance',initial.appearance);this.putSetting('contacts',initial.contacts);
+   this.putSetting('appearance',initial.appearance);this.putSetting('contacts',initial.contacts);this.putSetting('homepageBanner',studio.bannerSettings(initial.homepageBanner));
    this.putSetting('onlineInitialized',{date:new Date().toISOString(),version:initial.version});
   });
  }
@@ -160,12 +160,17 @@ export class BuildWiseCMS extends DurableObject {
      return json(200,{ok:true,version:row.version+1});
     }
    }
+   if(route==='/api/admin/homepage-banner'){
+    if(method==='GET')return json(200,studio.bannerSettings(this.getSetting('homepageBanner')));
+    if(method==='PUT'){const data=await body(request,32000),next=studio.validateBanner(data,studio.bannerSettings(this.getSetting('homepageBanner')),error);this.putSetting('homepageBanner',next);return json(200,next);}
+    error(405,'不支持此请求方式。');
+   }
    if(route==='/api/admin/appearance'){
     if(method==='GET')return json(200,this.getSetting('appearance'));
     if(method==='PUT'){const d=await body(request,8000);for(const k of ['primary','background','accent'])if(!/^#[a-f0-9]{6}$/i.test(d[k]))error(400,'颜色格式无效。');if(typeof d.fontScale!=='number'||d.fontScale<0.85||d.fontScale>1.25)error(400,'字号比例需在0.85至1.25之间。');for(const k of ['logo','heroImage'])if(typeof d[k]!=='string'||!validUrl(d[k],true))error(400,'图片地址无效。');this.putSetting('appearance',{primary:d.primary,background:d.background,accent:d.accent,fontScale:d.fontScale,logo:d.logo,heroImage:d.heroImage});return json(200,{ok:true});}
    }
    if(route==='/api/admin/media'&&method==='POST')return this.upload(request);
-   if(route==='/api/admin/backup'&&method==='GET')return json(200,{created:new Date().toISOString(),runtime:'cloudflare-online',pages:this.db.prepare('SELECT * FROM pages').all(),projects:this.projects.list(),inquiries:this.db.prepare('SELECT * FROM inquiries').all(),contacts:this.getSetting('contacts'),appearance:this.getSetting('appearance'),revisions:this.db.prepare('SELECT * FROM revisions').all()},{'Content-Disposition':'attachment; filename="buildwise-backup.json"'});
+   if(route==='/api/admin/backup'&&method==='GET')return json(200,{created:new Date().toISOString(),runtime:'cloudflare-online',pages:this.db.prepare('SELECT * FROM pages').all(),projects:this.projects.list(),inquiries:this.db.prepare('SELECT * FROM inquiries').all(),contacts:this.getSetting('contacts'),appearance:this.getSetting('appearance'),homepageBanner:studio.bannerSettings(this.getSetting('homepageBanner')),revisions:this.db.prepare('SELECT * FROM revisions').all()},{'Content-Disposition':'attachment; filename="buildwise-backup.json"'});
    const filter=()=>{
     const query=(url.searchParams.get('q')||'').slice(0,200),status=url.searchParams.get('status')||'',clauses=[],args=[];
     if(query){clauses.push("(name LIKE ? ESCAPE '\\' OR email LIKE ? ESCAPE '\\' OR company LIKE ? ESCAPE '\\' OR country LIKE ? ESCAPE '\\' OR requirements LIKE ? ESCAPE '\\')");const pattern='%'+query.replace(/[\\%_]/g,'\\$&')+'%';args.push(...Array(5).fill(pattern));}

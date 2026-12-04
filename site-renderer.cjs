@@ -16,6 +16,6 @@ module.exports = function createRenderer({ROOT, db, projects, getSetting, templa
   html = html.replace('</head>',appearance+'<script src="/language.js"></script></head>');
   if (settings.logo) html = html.replace(/<span class="mark"[^>]*>[\s\S]*?<\/span>/,`<img class="custom-logo" src="${escape(settings.logo)}" alt="BuildWise" style="width:44px;height:44px;object-fit:contain">`);
   if (settings.heroImage) html = html.replace('class="drawing"','class="drawing custom-hero"').replace(/<svg viewBox="0 0 500 400"[\s\S]*?<\/svg>/,`<img src="${escape(settings.heroImage)}" alt="" style="width:100%;height:400px;object-fit:cover;display:block;margin-top:30px">`);
-  return require('./studio-pages.cjs').decorate(require('./contacts.cjs')(projects.home(html,locale),locale,getSetting('contacts')),locale);
+  return require('./studio-pages.cjs').decorate(require('./contacts.cjs')(projects.home(html,locale),locale,getSetting('contacts')),locale,'/',getSetting('homepageBanner'));
  };
 };

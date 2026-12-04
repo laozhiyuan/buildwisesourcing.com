@@ -1,7 +1,8 @@
 'use strict';
 const $=id=>document.getElementById(id);
 let csrf='',currentView='inquiries',pageData=null,dirty=false,currentLead=null,leadPage=1,leadResult=null,rows=[],requestId=0;
-const names={inquiries:'客户询盘',content:'页面内容',projects:'项目管理',appearance:'图片更换与外观',contacts:'邮箱与社交账号',settings:'账户与备份'};
+let bannerData=null,bannerDirty=false,bannerBusy=false;
+const names={banner:'首页提示栏',inquiries:'客户询盘',content:'页面内容',projects:'项目管理',appearance:'图片更换与外观',contacts:'邮箱与社交账号',settings:'账户与备份'};
 const statusNames={new:'新询盘',contacted:'已联系',qualified:'有效商机',closed:'已结束',spam:'垃圾信息'};
 const localeNames={en:'英语','zh-CN':'中文',ar:'阿拉伯语',fr:'法语',es:'西班牙语'};
 const formatDate=s=>new Date(s).toLocaleString('zh-CN',{hour12:false});
@@ -16,17 +17,18 @@ async function api(url,options={}){
 function showLogin(){$('app').hidden=true;$('login-view').hidden=false;csrf='';}
 function showApp(user){csrf=user.csrf;$('account-name').textContent=user.username;$('login-view').hidden=true;$('app').hidden=false;}
 async function activate(view){
- if(contactsBusy)return;
+ if(contactsBusy||bannerBusy)return;
+ if(currentView==='banner'&&bannerDirty){if(!confirm('首页提示栏尚未保存，确认离开并放弃修改？'))return;bannerDirty=false;}
  if(currentView==='contacts'&&contactsDirty){if(!confirm('联系方式尚未保存，确认离开？'))return;contactsDirty=false;}
  if(currentView==='content'&&dirty&&view!=='content'&&!confirm('还有未保存的修改，确认离开？'))return;
  currentView=view;notice('');$('view-title').textContent=names[view];
  for(const key of Object.keys(names))$('view-'+key).hidden=key!==view;
  document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===view));
- try{if(view==='inquiries')await loadLeads();if(view==='content')await loadPage();if(view==='projects')await loadProjects();if(view==='appearance')await loadAppearance();if(view==='contacts')await loadContacts();}catch(e){fail(e);}
+ try{if(view==='inquiries')await loadLeads();if(view==='content')await loadPage();if(view==='projects')await loadProjects();if(view==='appearance')await loadAppearance();if(view==='banner')await loadBanner();if(view==='contacts')await loadContacts();}catch(e){fail(e);}
 }
 $('login-form').addEventListener('submit',async e=>{e.preventDefault();const button=e.currentTarget.querySelector('button');button.disabled=true;$('login-error').textContent='';try{const user=await api('/api/login',{method:'POST',body:JSON.stringify({username:$('username').value,password:$('password').value})});$('password').value='';showApp(user);await activate('inquiries');}catch(error){$('login-error').textContent=error.message;}finally{button.disabled=false;}});
 document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>activate(b.dataset.view)));
-$('logout').addEventListener('click',async()=>{if(dirty&&!confirm('有未保存内容，确认退出？'))return;try{await api('/api/admin/logout',{method:'POST',body:'{}'});dirty=false;showLogin();}catch(e){fail(e);}});
+$('logout').addEventListener('click',async()=>{if(contactsBusy||bannerBusy)return;if((dirty||contactsDirty||bannerDirty)&&!confirm('有未保存内容，确认退出？'))return;try{await api('/api/admin/logout',{method:'POST',body:'{}'});dirty=false;contactsDirty=false;bannerDirty=false;showLogin();}catch(e){fail(e);}});
 function filterQuery(){const q=new URLSearchParams();if($('lead-query').value.trim())q.set('q',$('lead-query').value.trim());if($('lead-filter').value)q.set('status',$('lead-filter').value);return q;}
 async function loadLeads(){
  const query=filterQuery();query.set('page',leadPage);const ticket=++requestId;const data=await api('/api/admin/inquiries?'+query);if(ticket!==requestId)return;
@@ -70,6 +72,18 @@ $('preview-page').addEventListener('click',async()=>{const preview=window.open('
 $('publish-page').addEventListener('click',async()=>{if(!confirm('确认发布当前语言内容？访客刷新后将看到修改。'))return;try{await savePage();const data=await api('/api/admin/pages/'+pageData.locale+'/publish',{method:'POST',body:JSON.stringify({version:pageData.version})});pageData.version=data.version;pageData.hasUnpublished=false;pageData.updated=new Date().toISOString();updatePageStatus();notice('当前语言已发布。其他语言保持不变。');}catch(e){fail(e);}});
 $('revert-page').addEventListener('click',async()=>{if(!confirm('放弃此语言的草稿修改，恢复为当前已发布内容？'))return;try{await api('/api/admin/pages/'+pageData.locale+'/revert',{method:'POST',body:JSON.stringify({version:pageData.version})});await loadPage();notice('已恢复已发布内容。');}catch(e){fail(e);}});
 function imagePreview(id,url){$(id).hidden=!url;if(url)$(id).src=url;else $(id).removeAttribute('src');}
+async function loadBanner(){
+ const data=await api('/api/admin/homepage-banner');if(currentView!=='banner')return;bannerData=data;bannerDirty=false;renderBanner();
+}
+function renderBanner(){
+ $('banner-url').value=bannerData.url;const container=$('banner-fields');container.replaceChildren();
+ for(const [locale,values] of Object.entries(bannerData.locales)){
+  const card=node('div',undefined,'panel');card.append(node('h3',localeNames[locale]));
+  for(const [key,title,max] of [['slogan','提示语',300],['label','链接文字',500]]){const label=node('label',title),input=node('textarea');input.id='banner-'+locale+'-'+key;input.value=values[key];input.rows=2;input.maxLength=max;input.required=true;input.dir=locale==='ar'?'rtl':'ltr';input.addEventListener('input',()=>{values[key]=input.value;bannerDirty=true;});label.append(input);card.append(label);}container.append(card);
+ }
+}
+$('banner-url').addEventListener('input',()=>{if(bannerData){bannerData.url=$('banner-url').value;bannerDirty=true;}});
+$('banner-form').addEventListener('submit',async e=>{e.preventDefault();if(bannerBusy||!bannerData)return;bannerBusy=true;$('banner-form').inert=true;try{bannerData=await api('/api/admin/homepage-banner',{method:'PUT',body:JSON.stringify(bannerData)});bannerDirty=false;renderBanner();notice('首页提示栏已保存，刷新前台即可看到新文字和链接。');}catch(error){fail(error);}finally{bannerBusy=false;$('banner-form').inert=false;}});
 async function loadAppearance(){const data=await api('/api/admin/appearance');for(const key of ['primary','background','accent','fontScale','logo','heroImage'])$(key).value=data[key];for(const key of ['logo','heroImage'])imagePreview(key+'-preview',data[key]);}
 $('appearance-form').addEventListener('submit',async e=>{e.preventDefault();try{const data=Object.fromEntries(['primary','background','accent','logo','heroImage'].map(k=>[k,$(k).value.trim()]));data.fontScale=Number($('fontScale').value);await api('/api/admin/appearance',{method:'PUT',body:JSON.stringify(data)});notice('外观已应用至全部语言页面。');}catch(error){fail(error);}});
 for(const key of ['logo','heroImage']){ $(key).addEventListener('input',()=>imagePreview(key+'-preview',$(key).value));$(key+'-file').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const result=await uploadImage(file);$(key).value=result.url;imagePreview(key+'-preview',result.url);notice('图片已上传。点击“保存并应用外观”后生效。');}catch(error){fail(error);}finally{e.target.value='';}});}
@@ -113,7 +127,7 @@ function renderContacts(){
  const add=node('button','＋ 添加社交账号','secondary');add.type='button';add.addEventListener('click',()=>{contactsData.accounts.push({platform:'whatsapp',name:'',value:''});contactsDirty=true;renderContacts();});container.append(add);
 }
 $('contacts-form').addEventListener('submit',async e=>{e.preventDefault();if(contactsBusy)return;contactsBusy=true;$('contacts-form').inert=true;try{contactsData=await api('/api/admin/contacts',{method:'PUT',body:JSON.stringify(contactsData)});contactsDirty=false;renderContacts();notice('联系方式已保存，前台按当前顺序显示全部账号。');}catch(error){fail(error);}finally{contactsBusy=false;$('contacts-form').inert=false;}});
-window.addEventListener('beforeunload',e=>{if(contactsDirty){e.preventDefault();e.returnValue='';}});
+window.addEventListener('beforeunload',e=>{if(contactsDirty||bannerDirty||bannerBusy){e.preventDefault();e.returnValue='';}});
 function projectSections(){const c=editingProject.content[projectLanguage]||= {};return c.sections||= [];}
 function renderSections(){const container=$('project-sections');container.replaceChildren();const sections=projectSections();sections.forEach((section,index)=>{const card=node('div',undefined,'section-editor');card.append(node('h4','段落 '+(index+1)));const label=node('label','段落文字'),input=node('textarea');input.rows=5;input.maxLength=10000;input.value=section.text||'';input.dir=projectLanguage==='ar'?'rtl':'ltr';input.addEventListener('input',()=>{section.text=input.value;projectDirty=true;});label.append(input);card.append(label);const preview=node('img');preview.className='image-preview';preview.hidden=!section.image;if(section.image)preview.src=section.image;preview.alt='段落图片预览';card.append(preview);for(const [key,title] of [['image','图片地址（可留空）'],['caption','图片说明']]){const label=node('label',title),input=node('input');input.value=section[key]||'';input.maxLength=key==='image'?2000:500;input.addEventListener('input',()=>{section[key]=input.value;projectDirty=true;if(key==='image'){preview.hidden=!input.value;preview.src=input.value;}});label.append(input);card.append(label);}const upload=node('input');upload.type='file';upload.accept='image/png,image/jpeg,image/webp';const uploadLabel=node('label','上传 / 更换本段图片');uploadLabel.append(upload);card.append(uploadLabel);upload.addEventListener('change',()=>{const file=upload.files[0];if(file)projectUpload(upload,async()=>{section.image=(await uploadImage(file)).url;renderSections();});});const tools=node('div',undefined,'toolbar');for(const [title,offset] of [['上移',-1],['下移',1]]){const button=node('button',title,'secondary');button.type='button';button.disabled=index+offset<0||index+offset>=sections.length;button.addEventListener('click',()=>{[sections[index],sections[index+offset]]=[sections[index+offset],sections[index]];projectDirty=true;renderSections();});tools.append(button);}const remove=node('button','删除段落','quiet');remove.type='button';remove.addEventListener('click',()=>{if((section.text||section.image)&&!confirm('确认删除此段落及其配图？'))return;sections.splice(index,1);projectDirty=true;renderSections();});tools.append(remove);card.append(tools);container.append(card);});}
 $('add-project-section').addEventListener('click',()=>{const sections=projectSections();if(sections.length>=30)return alert('每种语言最多30个段落。');sections.push({text:'',image:'',caption:''});projectDirty=true;renderSections();});
