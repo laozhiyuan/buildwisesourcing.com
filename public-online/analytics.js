@@ -26,9 +26,12 @@
   if(!loaded){
    window.dataLayer=window.dataLayer||[];
    window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};
-   window.gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+   if(!window.__buildwiseGoogleTagReady){
+    window.gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+    window.gtag('js',new Date());
+    window.__buildwiseGoogleTagReady=true;
+   }
    window.gtag('consent','update',{analytics_storage:'granted'});
-   window.gtag('js',new Date());
    window.gtag('config',id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:cleanLocation(),page_referrer:cleanReferrer()});
    const tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(id);tag.id='buildwise-ga4';document.head.append(tag);loaded=true;
   }else window.gtag('consent','update',{analytics_storage:'granted'});
